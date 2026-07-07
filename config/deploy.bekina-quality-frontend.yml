@@ -1,0 +1,27 @@
+service: barbados_frontend
+
+image: xeco/bekina-quality-frontend
+
+ssh:
+  user: devs
+
+proxy:
+  host: bekina-quality.binomium.mt
+  app_port: 3000
+  ssl: true
+  response_timeout: 60
+  buffering:
+    requests: true
+    responses: true
+  healthcheck:
+    interval: 10
+    path: /
+    timeout: 5
+
+servers:
+  web:
+    hosts:
+      - 10.133.6.52
+    proxy: true
+    options:
+      hostname: bekina-frontend

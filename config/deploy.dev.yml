@@ -1,0 +1,26 @@
+service: barbados_frontend
+
+image: xeco/barbados-frontend
+
+ssh:
+  user: devs
+
+proxy:
+  host: barbadosdev.xeco.be
+  app_port: 3000
+  response_timeout: 60
+  buffering:
+    requests: true
+    responses: true
+  healthcheck:
+    interval: 10
+    path: /
+    timeout: 5
+
+servers:
+  web:
+    hosts:
+      - 10.133.6.58
+    proxy: true
+    options:
+      hostname: barbados-frontend

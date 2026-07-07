@@ -1,0 +1,12 @@
+{
+    "Location": {
+        "Warehouse": "East"
+    },
+    "Product": {
+        "Item name": "Product 1",
+        "Item number": "123AB"
+    },
+    "Customer": {
+        "Customer id": 123
+    }
+}

@@ -1,0 +1,2107 @@
+{
+    "country": [
+      {
+        "_VALUE_": "USA",
+        "entity_type": "Location",
+        "region": [
+          {
+            "_VALUE_": "East",
+            "entity_type": "Location",
+            "name": [
+              {
+                "_VALUE_": "Location 1",
+                "entity_type": "Product",
+                "brand": [
+                  {
+                    "_VALUE_": "Brand A",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 238,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 301,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 316,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 331,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 391,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 363,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 377,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 381,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 295,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 352,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 410,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 227,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 309,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 407,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 293,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 235,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 265,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand B",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 248,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 261,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 415,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 286,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 243,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 328,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 274,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 304,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 388,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 349,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 335,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 371,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 359,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 361,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand C",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 338,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 254,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 365,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 398,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 276,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 374,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 405,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 306,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 307,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 411,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 268,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 289,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 342,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 355,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 231,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 402,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 319,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  }
+                ],
+                "empty_history": false
+              },
+              {
+                "_VALUE_": "Location 3",
+                "entity_type": "Product",
+                "brand": [
+                  {
+                    "_VALUE_": "Brand A",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 302,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 333,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 239,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 347,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 378,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 334,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 324,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 318,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 296,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 414,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 354,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 271,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 283,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 311,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 408,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 294,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 258,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 237,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 266,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand B",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 380,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 281,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 226,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 245,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 299,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 396,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 285,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 305,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 389,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 372,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 250,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 384,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 326,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 362,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand C",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 340,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 369,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 366,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 399,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 273,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 308,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 412,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 290,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 241,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 232,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 264,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 314,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 394,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 404,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 279,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 321,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  }
+                ],
+                "empty_history": false
+              }
+            ],
+            "empty_history": false
+          },
+          {
+            "_VALUE_": "South",
+            "entity_type": "Location",
+            "name": [
+              {
+                "_VALUE_": "Location 4",
+                "entity_type": "Product",
+                "brand": [
+                  {
+                    "_VALUE_": "Brand A",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 303,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 351,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 240,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 348,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 392,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 383,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 325,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 297,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 401,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 234,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 317,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 228,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 272,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 312,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 409,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 230,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 259,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 358,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 267,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand B",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 249,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 262,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 416,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 282,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 288,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 246,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 397,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 390,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 336,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 373,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 251,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 385,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 327,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 330,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand C",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 341,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 256,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 370,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 367,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 344,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 376,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 253,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 337,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 291,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 242,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 357,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 233,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 300,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 315,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 395,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  }
+                ],
+                "empty_history": false
+              }
+            ],
+            "empty_history": false
+          },
+          {
+            "_VALUE_": "West",
+            "entity_type": "Location",
+            "name": [
+              {
+                "_VALUE_": "Location 2",
+                "entity_type": "Product",
+                "brand": [
+                  {
+                    "_VALUE_": "Brand A",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 332,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 350,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 386,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 346,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 322,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 364,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 382,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 323,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 343,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 413,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 353,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 387,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 270,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 310,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 247,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 257,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 236,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand B",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 379,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 280,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 287,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 225,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 244,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 298,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 329,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 284,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 275,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 260,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 292,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 360,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  },
+                  {
+                    "_VALUE_": "Brand C",
+                    "entity_type": "Product",
+                    "color": [
+                      {
+                        "_VALUE_": "Black",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "L",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 339,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 229,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 255,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 345,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 417,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Blue",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 277,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 375,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 400,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 406,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 368,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Green",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 252,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 269,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      },
+                      {
+                        "_VALUE_": "Red",
+                        "entity_type": "Product",
+                        "size": [
+                          {
+                            "_VALUE_": "M",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 356,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "S",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 263,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 313,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 393,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 403,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          },
+                          {
+                            "_VALUE_": "XL",
+                            "entity_type": null,
+                            "_ITEM_ID_": [
+                              {
+                                "_VALUE_": 278,
+                                "empty_history": false
+                              },
+                              {
+                                "_VALUE_": 320,
+                                "empty_history": false
+                              }
+                            ],
+                            "empty_history": false
+                          }
+                        ],
+                        "empty_history": false
+                      }
+                    ],
+                    "empty_history": false
+                  }
+                ],
+                "empty_history": false
+              }
+            ],
+            "empty_history": false
+          }
+        ],
+        "empty_history": false
+      }
+    ],
+    "entity_type": "Location"
+  }

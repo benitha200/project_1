@@ -1,0 +1,16 @@
+{
+    "id": 2,
+    "name": "Navigator 2",
+    "description": "Second navigator to create unambiguous branches",
+    "attributes": [
+      "color",
+      "segment",
+      "region"
+    ],
+    "entity_types": [
+      "Product",
+      "Customer",
+      "Location"
+    ],
+    "is_selected": true
+  }

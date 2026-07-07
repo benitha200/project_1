@@ -1,0 +1,3685 @@
+:root {
+  --primary-color: #1890ff;
+  --background-color: #f9fafb;
+  --card-color: #ffffff;
+  --text-color: rgba(0,0,0,.85);
+  --background-color-gray: #deefff;
+  --bg-primary: #f9fafb;
+  --border-color: #e0e0e0;
+  --table-header-bg: #f9fafb;
+  --table-header-text: #1f2937;
+  --table-border-color: #e5e7eb;
+  --table-row-hover-bg: #f0f9ff;
+  --table-fixed-column-bg: #ffffff;
+
+  --list-item: #4b5563;
+  --list-item-color-hover: #1f2937;
+  --list-item-bg-hover: #f9fafb;
+}
+
+.dark-theme {
+  --primary-color: #1890ff;
+  --background-color: #141414;
+  --card-color: #23272f;
+  --text-color: #fff;
+  --background-color-gray: #2d2d2d;
+  --bg-primary: #2d2d2d;
+  --border-color: #434343;
+  --table-header-bg: #2a2f3a;
+  --table-header-text: #f0f2f5;
+  --table-border-color: #434343;
+  --table-row-hover-bg: rgba(56, 132, 255, 0.18);
+  --table-fixed-column-bg: #23272f;
+
+  --list-item: #f0f2f5;
+  --list-item-color-hover: #f0f2f5;
+  --list-item-bg-hover: #434343;
+}
+
+.ant-tree .ant-tree-node-selected {
+  background-color:rgba(41, 195, 234, 0.50) !important;
+  color: var(--text-color) !important;
+}
+
+table > thead > tr > th{ 
+  background-color: #f0f2f5 !important;
+}
+
+.dark-theme table > thead > tr > th{
+  color: #f0f2f5 !important;
+  background-color: var(--card-color) !important;
+}
+
+.my-demand-table .ant-table-cell {
+  padding: 16px 16px !important;
+}
+
+/* Supply Chain Table Grid Styling */
+.supply-chain-table .ant-table-thead > tr > th {
+  border-right: 1px solid #94a3b8 !important;
+  border-bottom: 1px solid #94a3b8 !important;
+}
+
+.supply-chain-table .ant-table-tbody > tr > td {
+  border-right: 1px solid #94a3b8 !important;
+  border-bottom: 1px solid #94a3b8 !important;
+}
+
+.supply-chain-table .ant-table-thead > tr:first-child > th:first-child {
+  border-top-left-radius: 6px;
+}
+
+.supply-chain-table .ant-table-thead > tr:first-child > th:last-child {
+  border-top-right-radius: 6px;
+}
+
+.supply-chain-table .ant-table-tbody > tr:last-child > td {
+  border-bottom: none !important;
+}
+
+.supply-chain-table .ant-table-tbody > tr > td:last-child {
+  border-right: none !important;
+}
+
+.supply-chain-table .ant-table-thead > tr > th:last-child {
+  border-right: none !important;
+}
+
+/* Remove gap between header and first data row */
+.supply-chain-table .ant-table-thead {
+  margin-bottom: 0 !important;
+}
+
+.supply-chain-table .ant-table-tbody > tr:first-child > td {
+  border-top: none !important;
+}
+
+/* Hide Ant Design measurement rows */
+.supply-chain-table .ant-table-tbody > tr[aria-hidden="true"] {
+  display: none !important;
+}
+
+.supply-chain-table .ant-table-tbody > tr[style*="height: 0px"] {
+  display: none !important;
+}
+
+/* Hide empty cells with height: 0px that create unwanted spacing */
+.supply-chain-table .ant-table-tbody > tr > td[style*="height: 0px"] {
+  display: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  height: 0 !important;
+  line-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Also hide cells in rows with height: 0px */
+.supply-chain-table .ant-table-tbody > tr[style*="height: 0px"] > td {
+  display: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  height: 0 !important;
+  line-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* General rule for all Ant Design tables - hide measurement rows and their cells */
+.ant-table-tbody > tr[style*="height: 0px"],
+.ant-table-tbody > tr[style*="height: 0px"] > td {
+  display: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  height: 0 !important;
+  line-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Hide empty cells that have height: 0px in their inline style */
+.ant-table-tbody > tr > td[style*="height: 0px"] {
+  display: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  height: 0 !important;
+  line-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Demand Table Grid Styling - matching analytics table border color */
+.demand-table .ant-table-thead > tr > th {
+  border-right: 1px solid var(--table-border-color) !important;
+  border-bottom: 1px solid var(--table-border-color) !important;
+}
+
+.demand-table .ant-table-tbody > tr > td {
+  border-right: 1px solid var(--table-border-color) !important;
+  border-bottom: 1px solid var(--table-border-color) !important;
+}
+
+.demand-table .ant-table-thead > tr:first-child > th:first-child {
+  border-top-left-radius: 6px;
+}
+
+.demand-table .ant-table-thead > tr:first-child > th:last-child {
+  border-top-right-radius: 6px;
+}
+
+.demand-table .ant-table-tbody > tr:last-child > td {
+  border-bottom: none !important;
+}
+
+.demand-table .ant-table-tbody > tr > td:last-child {
+  border-right: none !important;
+}
+
+.demand-table .ant-table-thead > tr > th:last-child {
+  border-right: none !important;
+}
+
+/* Remove gap between header and first data row */
+.demand-table .ant-table-thead {
+  margin-bottom: 0 !important;
+}
+
+.demand-table .ant-table-tbody > tr:first-child > td {
+  border-top: none !important;
+}
+
+/* Hide Ant Design measurement rows for demand table */
+.demand-table .ant-table-tbody > tr[aria-hidden="true"] {
+  display: none !important;
+}
+
+.demand-table .ant-table-tbody > tr[style*="height: 0px"] {
+  display: none !important;
+}
+
+/* Hide empty cells with height: 0px that create unwanted spacing */
+.demand-table .ant-table-tbody > tr > td[style*="height: 0px"] {
+  display: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  height: 0 !important;
+  line-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Also hide cells in rows with height: 0px */
+.demand-table .ant-table-tbody > tr[style*="height: 0px"] > td {
+  display: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  height: 0 !important;
+  line-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Reduce padding on row_title column */
+.supply-chain-table .ant-table-tbody > tr > td:first-child {
+  padding: 4px !important;
+}
+
+.supply-chain-table .ant-table-thead > tr > th:first-child {
+  padding: 4px !important;
+}
+
+/* More specific targeting for all header cells */
+.supply-chain-table .ant-table-thead > tr > th {
+  padding: 4px !important;
+}
+
+/* Font size for row_title column */
+.supply-chain-table .ant-table-tbody > tr > td:first-child {
+  font-size: 12px !important;
+}
+
+.supply-chain-table .ant-table-thead > tr > th:first-child {
+  font-size: 12px !important;
+}
+
+/* Font size for data columns */
+.supply-chain-table .ant-table-tbody > tr > td:not(:first-child) {
+  font-size: 12px !important;
+}
+
+.supply-chain-table .ant-table-thead > tr > th:not(:first-child) {
+  font-size: 12px !important;
+}
+
+/* Reduce padding on row_title column for demand table */
+.demand-table .ant-table-tbody > tr > td:first-child {
+  padding: 4px !important;
+}
+
+.demand-table .ant-table-thead > tr > th:first-child {
+  padding: 4px !important;
+}
+
+/* More specific targeting for all header cells in demand table */
+.demand-table .ant-table-thead > tr > th {
+  padding: 4px !important;
+}
+
+/* Font size for demand table - match analytics table default (14px) */
+/* No font-size override needed - using Ant Design default to match analytics table */
+
+/* Style editable rows in demand table with header background color */
+.demand-table .ant-table-tbody > tr.demand-editable-row-background > td {
+  background-color: var(--table-header-bg) !important;
+}
+
+.demand-table .ant-table-tbody > tr.demand-editable-row-background:hover > td {
+  background-color: var(--table-row-hover-bg) !important;
+}
+
+.editable-cell {
+  position: relative;
+}
+
+.editable-cell-value-wrap {
+  /* padding: 4px !important; */
+  background-color: #ffffff !important;
+  /* min-height: 2rem !important; */
+  text-align: right !important;
+}
+
+.dark-theme .editable-cell-value-wrap {
+  /* padding: 5px 12px !important; */
+  background-color:rgb(109, 108, 108) !important;
+  /* min-height: 2rem !important; */
+}
+
+.editable-row:hover .editable-cell-value-wrap,
+.demand-editable-row:hover .editable-cell-value-wrap,
+.supply-editable-row:hover .editable-cell-value-wrap {
+  /* padding: 4px 16px !important; */
+  border: 1px solid #f0f2f5 !important;
+  border-radius: 2px !important;
+}
+
+.dark-theme .editable-row:hover .editable-cell-value-wrap,
+.dark-theme .demand-editable-row:hover .editable-cell-value-wrap,
+.dark-theme .supply-editable-row:hover .editable-cell-value-wrap {
+  border: 1px solid #434343 !important;
+}
+
+.dark-theme .ant-table-wrapper .ant-table{
+  background-color: var(--card-color) !important;
+  color: #f0f2f5 !important;
+  border: none !important;
+}
+
+.my-demand-row-title .ant-table-cell-fix-left{
+  position: sticky !important;
+  z-index: 2 !important;
+}
+
+.ant-layout {
+  color: var(--text-color) !important;
+  background-color: var(--background-color) !important;
+}
+
+.card {
+  color: var(--text-color) !important;
+  background-color: var(--card-color) !important;
+}
+
+.card-selected {
+  color: var(--primary-color) !important;
+  background-color: var(--background-color) !important;
+}
+
+.title {
+  color: var(--text-color) !important;
+}
+
+.shadow-xs {
+  box-shadow: 5px 8px 24px 5px rgba(208, 216, 243, 0.6);
+}
+
+.hidden {
+  display: none;
+}
+
+.flex {
+  display: flex;
+  flex-direction: row;
+}
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-1 {
+  flex: auto 1;
+}
+
+.flex-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+.block {
+  display: block;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-end {
+  justify-content: end;
+}
+.items-center {
+  align-items: center;
+}
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* DatePicker input and popup in dark mode */
+.dark-theme .ant-picker,
+.dark-theme .ant-picker-range,
+.dark-theme .ant-picker-input > input {
+  background: var(--card-color) !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .ant-picker-focused,
+.dark-theme .ant-picker:hover {
+  border-color: #1890ff !important;
+  box-shadow: 0 0 0 2px rgba(24,144,255,0.2);
+}
+
+.dark-theme .ant-picker-dropdown,
+.dark-theme .ant-picker-panel-container,
+.dark-theme .ant-picker-panel {
+  background: var(--card-color) !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .ant-picker-cell,
+.dark-theme .ant-picker-header,
+.dark-theme .ant-picker-footer {
+  background: var(--card-color) !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-theme .ant-picker-cell-in-view.ant-picker-cell-selected .ant-picker-cell-inner,
+.dark-theme .ant-picker-cell-in-view.ant-picker-cell-range-start .ant-picker-cell-inner,
+.dark-theme .ant-picker-cell-in-view.ant-picker-cell-range-end .ant-picker-cell-inner {
+  background: #1890ff !important;
+  color: #fff !important;
+}
+
+.dark-theme .ant-picker-cell-today .ant-picker-cell-inner {
+  border-color: #1890ff !important;
+}
+
+.dark-theme .ant-picker-clear {
+  background: transparent !important;
+  color: #f1f1f1 !important;
+}
+
+.ant-page-header-heading-extra {
+  display: flex;
+}
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+.self-end {
+  align-self: flex-end;
+}
+
+/* Scaffold: hamburger next to title – visible on both mobile and desktop */
+.scaffold-hamburger {
+  display: flex !important;
+}
+
+/* Top navbar responsive behavior */
+.topnav-desktop {
+  display: flex;
+}
+
+.topnav-mobile {
+  display: none;
+}
+
+@media only screen and (max-width: 768px) {
+  .topnav-desktop {
+    display: none;
+  }
+
+  .topnav-mobile {
+    display: flex;
+  }
+}
+
+/* PADDING */
+.px-1 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.p-0 {
+  padding: 0 !important;
+}
+
+.p-1 {
+  padding: 0.5rem !important;
+}
+.p-1\/3 {
+  padding: 0.3rem;
+}
+.pl-1 {
+  padding-left: 0.5rem !important;
+}
+
+.pl-2 {
+  padding-left: 16px !important;
+}
+
+.pr-1 {
+  padding-right: 0.5rem !important;
+}
+
+.pr-2 {
+  padding-right: 16px !important;
+}
+
+.py-0 {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.py-1 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.py-1\/3 {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}
+
+.p-2 {
+  padding: 0.75rem;
+}
+
+.p-4 {
+  padding: 4rem;
+}
+
+.py-2 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.py-3 {
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.px-2 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.px-3 {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.px-4 {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.px-8 {
+  padding-left: 8rem;
+  padding-right: 8rem;
+}
+
+.px-10 {
+  padding-left: 10rem;
+  padding-right: 10rem;
+}
+
+.px-12 {
+  padding-left: 12rem;
+  padding-right: 12rem;
+}
+
+.px-16 {
+  padding-left: 16rem;
+  padding-right: 16rem;
+}
+
+.p-3 {
+  padding: 16px !important;
+}
+
+.p-4 {
+  padding: 24px;
+}
+
+.py-4 {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.p-5 {
+  padding: 2rem;
+}
+
+.pb-3 {
+  padding-bottom: 16px;
+}
+
+.pb-16 {
+  padding-bottom: 4.5rem;
+}
+
+/* MARGINS */
+.m-0 {
+  margin: 0;
+}
+
+.my-2 {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.my-3 {
+  margin-top: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+.mx-1 {
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+.mx-2 {
+  margin-left: 0.75rem;
+  margin-right: 0.75rem;
+}
+.mx-1\/3 {
+  margin-left: 0.3rem;
+  margin-right: 0.3rem;
+}
+.mx-4 {
+  margin-left: 4rem;
+  margin-right: 4rem;
+}
+.my-5 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.mt-1 {
+  margin-top: 0.5rem;
+}
+.mt-3 {
+  margin-top: 16px;
+}
+.mt-5 {
+  margin-top: 2rem;
+}
+
+.mr-2 {
+  margin-right: 0.75rem;
+}
+.mr-3 {
+  margin-right: 16px;
+}
+
+.mb-1 {
+  margin-bottom: 0.5rem;
+}
+.mb-2 {
+  margin-bottom: 0.75rem;
+}
+.mb-3 {
+  margin-bottom: 16px;
+}
+.mb-4 {
+  margin-bottom: 24px;
+}
+
+.ml-2 {
+  margin-left: 0.75rem;
+}
+
+.ml-3 {
+  margin-left: 0.85rem;
+}
+
+.ml-4 {
+  margin-left: 0.9rem;
+}
+
+.ml-5 {
+  margin-left: 1rem;
+}
+
+.ml-6 {
+  margin-left: 1.5rem;
+}
+
+.ml-0 {
+  margin-left: 0 !important;
+}
+
+.gap-0-5 {
+  gap: 0.5rem !important;
+}
+
+.gap-1 {
+  gap: 1rem !important;
+}
+
+.gap-2 {
+  gap: 2rem !important;
+}
+
+.gap-3 {
+  gap: 3rem !important;
+}
+
+/* DIMENSIONS */
+.w-1 {
+  width: 1rem !important;
+}
+.w-2 {
+  width: 2rem !important;
+}
+.w-3 {
+  width: 3rem !important;
+}
+.w-4 {
+  width: 4rem !important;
+}
+
+.h-1 {
+  height: 1rem !important;
+}
+.h-2 {
+  height: 2rem !important;
+}
+.h-3 {
+  height: 3rem !important;
+}
+.h-4 {
+  height: 4rem !important;
+}
+
+
+.w-14 {
+  width: 14rem !important;
+}
+
+.w-20 {
+  width: 20rem;
+}
+
+.h-screen {
+  height: 100vh;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.w-screen {
+  width: 100vw;
+}
+
+.w-full {
+  width: 100%;
+}
+.w-1\/4 {
+  width: 40%;
+}
+
+/* COLORS */
+.bg-white {
+  background: #fff;
+}
+
+.bg-secondary {
+  background-color: #efefef;
+}
+
+.bg-branding-blue {
+  background-color: #004688;
+}
+
+.bg-branding-teal {
+  background-color: #04abd3;
+}
+
+.bg-blue-transparent {
+  background-color: var(--background-color-gray);
+}
+
+.bg-transparent {
+  background-color: transparent !important;
+}
+
+.bg-primary {
+  background-color: var(--bg-primary) !important;
+}
+
+.bg-primary-dark {
+  background-color: #e5e7eb !important; /* bg-gray-200 */
+}
+
+.bg-primary-darker {
+  background-color: #d1d5db !important; /* bg-gray-300 */
+}
+
+.bg-primary-darkest {
+  background-color: #9ca3af !important; /* bg-gray-400 */
+}
+
+/* Hover effects for supply table rows */
+.supply-chain-table .ant-table-tbody > tr.bg-primary-dark:hover > td,
+.supply-planning-table .ant-table-tbody > tr.bg-primary-dark:hover > td {
+  background-color: #d1d5db !important; /* bg-gray-300 */
+}
+
+.supply-chain-table .ant-table-tbody > tr.bg-primary-darker:hover > td,
+.supply-planning-table .ant-table-tbody > tr.bg-primary-darker:hover > td {
+  background-color: #9ca3af !important; /* bg-gray-400 */
+}
+
+.supply-chain-table .ant-table-tbody > tr.bg-primary-darkest:hover > td,
+.supply-planning-table .ant-table-tbody > tr.bg-primary-darkest:hover > td {
+  background-color: #6b7280 !important; /* bg-gray-500 */
+}
+
+.bg-gray-200 {
+  background-color: #eff2f5;
+}
+
+.bg-gray-800 {
+  background-color: #2d2d2d;
+}
+
+.ant-layout-sider,
+.ant-page-header-ghost {
+  background-color: #fff !important;
+}
+
+.text-white {
+  color: #fff;
+}
+.text-secondary {
+  color: #bfbfbf;
+}
+.text-black {
+  color: #000;
+}
+.text-black-50 {
+  color: rgb(0, 0, 0, 0.5);
+}
+.text-gray {
+  color: rgb(128, 128, 128) !important;
+}
+.text-gray-300 {
+  color: #e6e8ec;
+}
+
+.text-branding-blue {
+  color: #004688;
+}
+
+.text-branding-teal {
+  color: #04abd3;
+}
+.text-blue {
+  color: #1890ff;
+}
+
+.bg-gray {
+  background: #fafafa;
+}
+/* FONTS */
+.font-bold {
+  font-weight: bold;
+}
+.font-medium {
+  font-weight: 500;
+}
+.text-xs {
+  font-size: 0.75rem; /* 12px */
+  line-height: 16px; /* 16px */
+}
+.text-sm {
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.25rem; /* 20px */
+}
+.text-lg {
+  font-size: 16px;
+  line-height: 16px;
+}
+.text-xl {
+  font-size: 20px;
+  line-height: 16px;
+}
+.letter-28 {
+  letter-spacing: 0.28px;
+}
+
+/* OVERFLOW */
+.overflow-y-hidden {
+  overflow-y: hidden;
+}
+
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.overflow-x-hidden {
+  overflow-x: hidden;
+}
+
+.overflow-x-auto {
+  overflow-x: auto;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.modal-wrapper .ant-modal-content,
+.modal-wrapper .ant-modal-content .ant-modal-header {
+  border-radius: 20px 20px 20px 20px;
+  width: var(--modal-width);
+  height: var(--modal-height);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+
+.ant-table-tbody > tr > td {
+  padding: 2px !important;
+  text-align: right !important;
+}
+
+.ant-table-tbody > tr > td:first-child {
+  text-align: left !important;
+}
+
+/* Inventory optimization table: center numeric cells, left-align stock type */
+.inventory-optimization-table .ant-table-thead > tr > th,
+.inventory-optimization-table .ant-table-tbody > tr > td {
+  text-align: center !important;
+}
+.inventory-optimization-table .ant-table-thead > tr > th:first-child,
+.inventory-optimization-table .ant-table-tbody > tr > td:first-child {
+  text-align: left !important;
+}
+
+/* Inventory optimization total row - use theme-aware background */
+.inventory-optimization-table .ant-table-tbody > tr.io-total-row > td {
+  background-color: var(--table-header-bg) !important;
+  font-weight: 600;
+}
+
+.border-none .ant-table-tbody > tr > td,
+.border-none .ant-table-thead > tr > th {
+  border-bottom: none !important;
+}
+.ant-table-thead > tr > th.small {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+.ant-table-thead > tr > th.current-region {
+  background-color: #004688 !important;
+  color: white;
+}
+.ant-table-thead > tr > th.font-bold {
+  font-weight: bold;
+}
+.ant-table-tbody > tr > td.budget-cell {
+  background-color: #04abd3;
+  color: white;
+  border-bottom: 2px solid #004688;
+  border-top: 2px solid #004688;
+}
+.ant-table-tbody > tr > td.budget-cell.ant-table-cell-row-hover {
+  background: #04abd3 !important;
+  color: white;
+}
+.ant-table-tbody > tr > td.ant-table-cell {
+  background: var(--card-color);
+  color: var(--text-color);
+}
+.ant-table-cell {
+  padding-bottom: 8px !important;
+}
+.ant-table-tbody > tr > td.grouped-cells {
+  border-bottom: 2px solid #004688;
+}
+.ant-table-thead > tr > th.child-header {
+  border-bottom: 2px solid #004688;
+  border-top: 2px solid #004688;
+}
+.ant-table-tbody > tr > td.last-cell {
+  border-bottom: 2px solid #004688;
+}
+
+.borderless-table
+  .ant-table-thead
+  > tr
+  > th:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before {
+  display: none;
+}
+
+/* REMOVE BACKGROUND COLOR ON TABLE HEADERS */
+.ant-table-thead > tr > th {
+  background-color: var(--bg-primary) !important;
+  text-transform: uppercase;
+}
+
+/* RESET POPCONFIRM */
+#adjustment-popconfirm .ant-popover-message-title {
+  padding-left: 0;
+}
+#adjustment-popconfirm button.ant-btn-sm {
+  height: 30px;
+  min-width: 80px;
+}
+#adjustment-popconfirm textarea:hover,
+#adjustment-popconfirm textarea:focus {
+  border-width: 2px !important;
+  box-shadow: none !important;
+}
+
+/* SUPPLY TABLE */
+.col-span {
+  column-span: 2;
+}
+.th-center {
+  text-align: center !important;
+}
+.border-r-black {
+  border-right-color: #00000047 !important;
+} 
+
+/* BORDERS */
+.border-none {
+  border: none;
+}
+
+.border-t-none {
+  border-top: none;
+}
+
+.border-2-blue {
+  border: 2px solid #40a9ff;
+}
+
+.border {
+  border: 1px solid #d9d9d9;
+}
+
+.border-2 {
+  border: 2px solid #d9d9d9 !important;
+}
+.border-w-2 {
+  border-width: 2px !important;
+}
+
+.border-b-2 {
+  border-bottom: 2px solid #d9d9d9;
+}
+
+.border-b-none {
+  border-bottom: none !important;
+}
+
+.border-t-2 {
+  border-top: 2px solid #d9d9d9;
+}
+.border-t {
+  border-top: 1px solid #d9d9d9;
+}
+
+.border-r {
+  border-right: 1px solid #d9d9d9;
+}
+
+.border-r-2 {
+  border-right: 2px solid #d9d9d9;
+}
+
+.border-r-4 {
+  border-right: 4px solid #d9d9d9;
+}
+
+.border-l-2 {
+  border-left: 2px solid #d9d9d9;
+}
+.border-l-4 {
+  border-left: 4px solid #d9d9d9;
+}
+.border-l {
+  border-left: 1px solid #d9d9d9;
+}
+
+.border-x-2 {
+  border-left: 2px solid #d9d9d9;
+  border-right: 2px solid #d9d9d9;
+}
+
+.border-y-2 {
+  border-top: 2px solid #d9d9d9;
+  border-bottom: 2px solid #d9d9d9;
+}
+
+.border-b {
+  border-bottom: 1px solid rgba(209, 213, 219, 1);
+}
+
+.border-b-4 {
+  border-bottom: 4px solid rgba(209, 213, 219, 1);
+}
+
+.border-branding-blue {
+  border-color: #004688;
+}
+.border-blue {
+  border-color: #1890ff;
+}
+.border-gray-300 {
+  border-color: #d9d9d9 !important;
+}
+.border-gray-100 {
+  border-color: rgb(217, 217, 217, 0.3);
+}
+
+/* BORDER RADIUS */
+.rounded-sm,
+.rounded-sm .ant-select-selector,
+.select-options.rounded-sm > .ant-select-selector {
+  border-radius: 5px !important;
+  -webkit-border-radius: 5px !important;
+  -moz-border-radius: 5px !important;
+  -ms-border-radius: 5px !important;
+  -o-border-radius: 5px !important;
+}
+
+.rounded-md {
+  border-radius: 10px !important;
+  -webkit-border-radius: 10px !important;
+  -moz-border-radius: 10px !important;
+  -ms-border-radius: 10px !important;
+  -o-border-radius: 10px !important;
+}
+.rounded-full {
+  border-radius: 999px;
+  -webkit-border-radius: 999px;
+  -moz-border-radius: 999px;
+  -ms-border-radius: 999px;
+  -o-border-radius: 999px;
+}
+.rounded-md-ry {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.rounded-md-ly {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+/* HOVER */
+.hover\:text-blue:hover {
+  color: #54b1ff;
+}
+.hover\:bg-primary:hover {
+  background-color: #f0f2f5 !important;
+}
+
+.selected-text-blue {
+  color: #0469c7;
+}
+
+/* CURSOR */
+.pointer {
+  cursor: pointer;
+}
+
+button:disabled {
+  color: rgba(0, 0, 0, 0.25);
+  border: 1px solid #d9d9d9;
+  background: #f5f5f5;
+  text-shadow: none;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+*[role='button'],
+*[role='tab'] {
+  cursor: pointer;
+}
+
+/* FORCE UPDATE TO THE NAVIGATOR */
+.ant-tree-switcher {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ant-picker-range {
+  height: 100%;
+}
+
+.ant-picker.rounded-md {
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+.navigator-panel {
+  height: 100vh !important;
+  overflow-y: auto;
+}
+
+.h-92 {
+  height: calc(100vh - 62px);
+}
+.min-h-screen {
+  min-height: 100vh;
+}
+.btn-height {
+  height: 42px !important;
+}
+.h-42 {
+  height: 42px !important;
+}
+.h-40 {
+  height: 40px !important;
+}
+
+/* POSITIONS */
+.relative {
+  position: relative;
+}
+.absolute {
+  position: absolute;
+}
+.left-0 {
+  left: 0;
+}
+
+/* RESET MARGINS ON HEADING EXTRA */
+.ant-page-header-heading-extra {
+  margin: 0 !important;
+}
+
+/* RESET SELECT TAG */
+.select-options {
+  min-width: 150px;
+}
+
+.select-options > .ant-select-selector {
+  height: 42px !important;
+  align-items: center;
+  border-width: 2px !important;
+  border-radius: 10px !important;
+  -webkit-border-radius: 10px !important;
+  -moz-border-radius: 10px !important;
+  -ms-border-radius: 10px !important;
+  -o-border-radius: 10px !important;
+}
+.select-35 > .ant-select-selector {
+  height: 35px !important;
+  display: flex !important;
+  align-items: center;
+  border: 2px solid #d9d9d9 !important;
+}
+
+.prediction-select {
+  width: 200px;
+  min-width: 200px;
+  max-width: 200px;
+  color: #1890ff !important;
+}
+
+.best-model-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.best-model-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(24, 144, 255, 0.14);
+  color: #1890ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1.4;
+}
+
+.max-w-md {
+  max-width: 240px !important;
+}
+.max-w-lg {
+  max-width: 320px !important;
+}
+.max-w-xl {
+  max-width: 480px !important;
+}
+.max-w-2xl {
+  max-width: 800px !important;
+}
+
+.tree, ul {
+  list-style-type: none;
+  color: #888;
+}
+
+.tree, ul.nested {
+  position: relative;
+}
+
+.tree, ul.nested::before {
+  position: absolute;
+  content: '';
+  left: 7.2%;
+  width: 4rem;
+  height: 100%;
+  border-left: 1.3px solid #888;
+}
+
+.tree, ul.li.nested::after {
+  position: absolute;
+  content: '';
+  left: 7.2%;
+  width: 1.5rem;
+  height: 100%;
+  border-bottom: 1.3px solid #888;
+}
+
+.folder {
+  text-transform: capitalize;
+}
+
+.folder::before {
+  display: inline-block;
+  content: '📁';
+}
+
+.tree-line {
+  margin-left: 1rem;
+}
+.tree-region {
+  margin-left: 1.4rem;
+}
+.tree-group {
+  margin-left: 1.8rem;
+}
+.tree-category {
+  margin-left: 2.2rem;
+}
+.tree-item {
+  margin-left: 2.6rem;
+}
+
+.w-50 {
+  width: 50px !important;
+}
+
+.w-80 {
+  width: 80px !important;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.avatar {
+    width: 500px;
+    height: 500px;
+    background-color: #bfbfbf;
+}
+
+.wrapper-content {
+    width: 500px;
+    min-width: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.divider {
+    width: 1px;
+    height: 200px;
+    margin: 0 64px;
+    border-radius: 8px;
+    background-color: #04abd3;
+}
+
+.wrapper-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.profile-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.profile-item-label {
+    font-weight: normal;
+    font-size: 14px;
+    color: #434343;
+}
+
+.profile-item-data {
+    font-weight: bold;
+    font-size: 18px;
+    color: #000000;
+}
+
+
+/* RESPONSIVE */
+@media only screen and (min-width: 1200px) {
+  .xxl\:w-23 {
+    width: 23rem;
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .xlg-block {
+    display: block;
+  }
+  .xlg-hidden {
+    display: none;
+  }
+  .menu-wrapper {
+    height: auto;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  .xl\:w-20 {
+    width: 20rem;
+  }
+  .xl\:block {
+    display: block;
+  }
+  .prediction-select {
+    width: 350px;
+    min-width: 350px;
+    max-width: 350px;
+  }
+  .navigator-panel {
+    flex: 0 0 'auto' !important;
+    max-width: 'auto' !important;
+    min-width: 'auto' !important;
+    width: 'auto' !important;
+  }
+}
+
+@media only screen and (min-width: 992px) {
+  .lg\:w-16 {
+    width: 16rem;
+  }
+
+  .lg\:hidden {
+    display: none;
+  }
+
+  .lg\:block {
+    display: block;
+  }
+
+  .lg\:no-wrap {
+    flex-wrap: nowrap;
+  }
+  .lg\:w-1\/7 {
+    width: 70%;
+  }
+  .prediction-select {
+    width: 350px;
+    min-width: 350px;
+    max-width: 350px;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .md\:w-14 {
+    width: 14rem;
+  }
+
+  .md\:hidden {
+    display: none;
+  }
+
+  .md-hidden {
+    display: none;
+  }
+
+  .md\:block {
+    display: none;
+  }
+
+  .md\:pr-4 {
+    padding-right: 24px !important;
+  }
+  .md\:p-4 {
+    padding: 24px;
+  }
+
+  .navigator-panel,
+  .h-92 {
+    height: calc(100vh - 62px);
+  }
+  .menu-wrapper {
+    height: calc(100vh - 100px);
+  }
+}
+
+@media only screen and (min-width: 576px) {
+  .sm\:hidden {
+    display: none;
+  }
+
+  .sm\:block {
+    display: none;
+  }
+}
+
+.custom-overlay {
+  left: calc(100vw - 330px) !important;
+}
+
+/* ANIMATIONS */
+.animate-all-500 {
+  transition: all 500ms ease-in-out;
+  -webkit-transition: all 500ms ease-in-out;
+  -moz-transition: all 500ms ease-in-out;
+  -ms-transition: all 500ms ease-in-out;
+  -o-transition: all 500ms ease-in-out;
+}
+.all-500 {
+  transition: all 500ms;
+  -webkit-transition: all 500ms;
+  -moz-transition: all 500ms;
+  -ms-transition: all 500ms;
+  -o-transition: all 500ms;
+}
+.all-15-eio {
+  transform: all 0.15s ease-in-out 0s;
+  -webkit-transform: all 0.15s ease-in-out 0s;
+  -moz-transform: all 0.15s ease-in-out 0s;
+  -ms-transform: all 0.15s ease-in-out 0s;
+  -o-transform: all 0.15s ease-in-out 0s;
+}
+div[role='menuitem'].ant-menu-submenu-title {
+  padding-left: 14px !important;
+}
+
+/* COLLAPSE MENU */
+.ant-menu-inline-collapsed .ant-menu-item {
+  display: flex;
+  align-items: center;
+}
+.ant-menu-inline-collapsed .ant-menu-submenu .-title-content {
+  display: none;
+}
+
+/* SPINNER */
+.custom-spinner {
+  display: flex !important;
+  align-items: center;
+}
+.custom-spinner .ant-spin-text {
+  margin-left: 0.75rem;
+  font-size: 12px;
+}
+
+.display-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-gap: 16px;
+}
+
+.display-grid-horizon {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .display-grid-horizon {
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .display-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .display-grid-horizon {
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 8px;
+  }
+}
+
+.display-grid-item {
+  min-width: 220px;
+  min-height: 220px;
+  cursor: pointer;
+}
+
+.display-grid-item-horizon {
+  min-width: 80px;
+  min-height: auto;
+  cursor: pointer;
+}
+
+.min-width-button  {
+  min-width: 150px;
+}
+
+.min-width-button-add-tree  {
+  width: 120px;
+  height: 120px;
+  cursor: pointer;
+}
+
+.dark-theme .ant-input,
+.dark-theme .ant-select-selector {
+  background: var(--card-color) !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+  transition: border-color 0.2s;
+}
+.dark-theme .ant-input:focus,
+.dark-theme .ant-select-focused .ant-select-selector {
+  border-color: #1890ff !important;
+  box-shadow: 0 0 0 2px rgba(24,144,255,0.2);
+}
+
+.dark-theme .ant-layout-sider,
+.dark-theme .sidebar {
+  background: var(--card-color) !important;
+  color: #f1f1f1 !important;
+  border-right: 1px solid var(--card-color) !important;
+}
+
+.dark-theme ::-webkit-scrollbar {
+  width: 8px;
+  background: var(--card-color);
+}
+.dark-theme ::-webkit-scrollbar-thumb {
+  background: var(--card-color);
+  border-radius: 4px;
+}
+
+body, .ant-layout, .card, .ant-table, .ant-input, .ant-select-selector {
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.dark-theme .ant-table-tbody > tr:hover > td {
+  background: #30343b !important;
+}
+
+/* Tree (sidebar) dark mode */
+.dark-theme .ant-tree {
+  background: var(--card-color) !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-theme .ant-tree .ant-tree-node-content-wrapper {
+  background: transparent !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-theme .ant-tree .ant-tree-node-content-wrapper:hover {
+  background: var(--card-color) !important;
+  color: #fff !important;
+}
+
+/* Fix alignment and spacing of switcher hover area */
+.ant-tree-switcher {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.ant-tree-switcher > div {
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.dark-theme .ant-tree .ant-tree-node-selected {
+  background: var(--card-color) !important;
+  color: #1890ff !important;
+  font-weight: 500;
+}
+
+.dark-theme .ant-tree .ant-tree-switcher {
+  color: #bfbfbf !important;
+}
+
+.dark-theme .ant-tree .ant-tree-title {
+  color: inherit !important;
+}
+
+/* Optional: make the tree lines lighter in dark mode */
+.dark-theme .ant-tree .ant-tree-switcher-line-icon {
+  stroke: #444 !important;
+}
+
+/* Select and Radio in dark mode */
+.dark-theme .ant-select-selector,
+.dark-theme .ant-radio-button-wrapper {
+  background: var(--card-color) !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .ant-select-open .ant-select-selector,
+.dark-theme .ant-select-focused .ant-select-selector {
+  border-color: #1890ff !important;
+  box-shadow: 0 0 0 2px rgba(24,144,255,0.2);
+}
+
+.dark-theme .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+  color: #1890ff !important;
+  background: var(--card-color) !important;
+  border-color: #1890ff !important;
+}
+
+.dark-theme .ant-btn-primary {
+  background: #1890ff !important;
+  border-color: #1890ff !important;
+  color: #fff !important;
+}
+
+.fullscreen-dialog .ant-modal {
+  width: 90vw !important;
+  max-width: 98vw !important;
+  height: 90vh;
+  top: 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.fullscreen-dialog .ant-modal-content {
+  height: 85vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.noselect {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -ms-user-select: none !important;
+}
+
+.top-navbar-fixed {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  z-index: 1000 !important;
+  background: var(--card-color) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+  min-height: 48px !important;
+}
+
+.top-navbar-fixed .ant-page-header-heading {
+  align-items: stretch !important;
+}
+
+.top-navbar-fixed .ant-page-header-heading-extra {
+  align-items: stretch !important;
+  height: 48px !important;
+}
+
+/* Nav links stretch to full height so selected border sits on the divider */
+.topnav-desktop {
+  align-items: stretch !important;
+  height: 48px !important;
+}
+
+.topnav-desktop .topnav-link {
+  display: flex !important;
+  align-items: center !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.left-nav-menu {
+  border-right: 1px solid var(--border-color) !important;
+}
+
+.main-content {
+  padding: 8px !important;
+  margin-top: 48px !important;
+}
+
+/* Account Settings */
+
+/* --- AccountSettings.css --- */
+
+/* Main container */
+.account-settings-container {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    background-color: var(--bg-secondary);
+    border-radius: 8px;
+}
+
+/* Mobile: Stack vertically */
+@media only screen and (max-width: 768px) {
+    .account-settings-container {
+        flex-direction: column;
+    }
+}
+
+/* --- Left Column (Sidemenu) --- */
+.settings-sidemenu {
+    flex: 0 0 220px;
+    background-color: var(--card-color);
+    border-radius: 8px;
+    padding: 16px 0 0 0;
+}
+
+/* Mobile: Full width for sidemenu */
+@media only screen and (max-width: 768px) {
+    .settings-sidemenu {
+        flex: none;
+        width: 100%;
+    }
+    
+    .settings-sidemenu li {
+        padding: 12px 16px;
+    }
+}
+
+.settings-sidemenu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.settings-sidemenu li {
+    padding: 12px 24px;
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--list-item);
+    transition: all 0.2s ease;
+    border-left: 3px solid transparent;
+}
+
+.settings-sidemenu li:hover {
+    background-color: var(--list-item-bg-hover);
+    color: var(--list-item-color-hover);
+}
+
+.settings-sidemenu li.active {
+    background-color: #e9efff;
+    color: #2563eb;
+    font-weight: 600;
+    border-left: 3px solid #2563eb;
+}
+
+.settings-sidemenu li.danger {
+    color: #dc2626;
+}
+
+.settings-sidemenu li.danger:hover,
+.settings-sidemenu li.danger.active {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    border-left-color: #dc2626;
+}
+
+.sidemenu-divider {
+    height: 1px;
+    margin: 8px 16px;
+    background-color: var(--border-color);
+    list-style: none;
+    padding: 0;
+}
+
+/* --- Right Column (Content) --- */
+.account-settings-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Mobile: Fit content height */
+@media only screen and (max-width: 768px) {
+    .account-settings-content {
+        height: fit-content;
+        flex: none;
+    }
+}
+
+/* Responsive padding for Navigator Settings */
+.navigator-settings-container {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+@media only screen and (min-width: 640px) {
+    .navigator-settings-container {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .navigator-settings-container {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    .navigator-settings-container {
+        padding-left: 150px;
+        padding-right: 150px;
+    }
+}
+
+/* --- Base Card --- */
+.settings-card {
+    background-color: var(--card-color);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+.settings-card-header {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 8px 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+@media only screen and (min-width: 768px) {
+    .settings-card-header {
+        flex-direction: row;
+        align-items: center;
+        gap: 0;
+    }
+}
+
+.settings-card-header h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.settings-card-body {
+    padding: 16px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+@media only screen and (max-width: 576px) {
+    .settings-card-body {
+        padding: 16px;
+    }
+    
+    .settings-card-header {
+        padding: 12px 16px;
+    }
+}
+
+/* --- Profile Header Card --- */
+.my-profile-card {
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.my-profile-card .profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.my-profile-card .profile-info h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+
+.my-profile-card .profile-info p {
+    margin: 0 0 4px;
+    color: #6b7280;
+}
+
+.my-profile-card .profile-info span {
+    color: #9ca3af;
+    font-size: 0.875rem;
+}
+
+.my-profile-card .ant-btn {
+    font-weight: 500;
+    color: #4b5563;
+}
+
+/* --- Info Grid for Personal/Address Cards --- */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+@media only screen and (min-width: 768px) {
+    .info-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-label {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.info-value {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+/* --- Avatar Upload Button --- */
+.profile-avatar-container {
+    position: relative;
+    width: 80px; /* Match avatar size */
+    height: 80px; /* Match avatar size */
+}
+
+.profile-avatar-container .ant-avatar {
+    display: block;
+}
+
+.avatar-edit-button {
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    background: #fff;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.avatar-edit-button .anticon {
+    font-size: 16px;
+}
+
+/* --- Dark Mode --- */
+.dark-theme .account-settings-container {
+    background-color: #111827;
+}
+
+.dark-theme .settings-sidemenu {
+    background-color: #1f2937;
+}
+
+.dark-theme .settings-sidemenu li {
+    color: #9ca3af;
+}
+
+.dark-theme .settings-sidemenu li:hover {
+    background-color: #2c3a4b;
+    color: var(--border-color);
+}
+
+.dark-theme .settings-sidemenu li.active {
+    background-color: #2c3a5e;
+    color: #a5b4fc;
+    border-left-color: #6366f1;
+}
+
+.dark-theme .settings-sidemenu li.danger {
+    color: #f87171;
+}
+.dark-theme .settings-sidemenu li.danger:hover,
+.dark-theme .settings-sidemenu li.danger.active {
+    color: #ef4444;
+    background-color: #3f2222;
+    border-left-color: #ef4444;
+}
+
+.dark-theme .settings-card {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+.dark-theme .settings-card-header {
+    border-bottom-color: #374151;
+}
+
+.dark-theme .settings-card-header h3 {
+    color: #f3f4f6;
+}
+
+.dark-theme .my-profile-card .profile-info h4,
+.dark-theme .info-value {
+    color: #f3f4f6;
+}
+
+.dark-theme .my-profile-card .profile-info p,
+.dark-theme .my-profile-card .profile-info span,
+.dark-theme .info-label {
+    color: #9ca3af;
+}
+
+.dark-theme .settings-card-header .ant-btn,
+.dark-theme .my-profile-card .ant-btn {
+    color: #9ca3af;
+}
+
+/* Keep settings forms readable in dark mode (including Forecast Navigator Settings) */
+.dark-theme .settings-card .ant-form-item-label > label,
+.dark-theme .settings-card .ant-form-item-required,
+.dark-theme .settings-card .ant-form-item-label > label .ant-form-item-tooltip {
+    color: #d1d5db !important;
+}
+
+.dark-theme .settings-card .ant-form-item-explain-error {
+    color: #fca5a5 !important;
+}
+
+.dark-theme .settings-card .ant-select-selector,
+.dark-theme .settings-card .ant-input-number,
+.dark-theme .settings-card .ant-input-number-input {
+    background: #111827 !important;
+    color: #e5e7eb !important;
+    border-color: #374151 !important;
+}
+
+.dark-theme .settings-card .ant-select-arrow,
+.dark-theme .settings-card .ant-select-clear {
+    color: #9ca3af !important;
+}
+
+.dark-theme .settings-card .ant-radio-button-wrapper {
+    background: #111827;
+    border-color: #374151;
+    color: #d1d5db;
+}
+
+.dark-theme .settings-card .ant-radio-button-wrapper:not(:first-child)::before {
+    background-color: #374151;
+}
+
+.dark-theme .settings-card .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #f9fafb;
+}
+
+.dark-theme .avatar-edit-button {
+    background: #2c3a4b;
+    border-color: #4b5563;
+    color: #d1d5db;
+}
+
+.dark-theme .sidemenu-divider {
+    background-color: #374151;
+}
+
+/* Borderless input/select mimics outlined on hover/focus */
+.ant-input-borderless:hover,
+.ant-input-borderless:focus,
+.ant-input-borderless.ant-input-focused {
+  border: 1px solid #d9d9d9 !important;
+  background: #fff;
+  box-shadow: none;
+}
+
+.ant-input-borderless:focus,
+.ant-input-borderless.ant-input-focused {
+  border: 1px solid #40a9ff !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.ant-select-borderless .ant-select-selector:hover,
+.ant-select-borderless.ant-select-open .ant-select-selector,
+.ant-select-borderless .ant-select-selector:focus {
+  border: 1px solid #d9d9d9 !important;
+  background: #fff;
+  box-shadow: none;
+}
+
+.ant-select-borderless.ant-select-focused .ant-select-selector,
+.ant-select-borderless .ant-select-selector:focus {
+  border: 1px solid #40a9ff !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+} 
+
+/* --- NAVIGATOR --- */
+
+/* --- Separated Master-Detail Layout for Navigators --- */
+
+/* Main container for the two-column grid */
+.navigator-master-detail {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+}
+
+/* --- Left Column (Master List) --- */
+.master-list {
+  background-color: #f9fafb;
+  border-radius: 12px;
+  padding: 16px;
+  height: fit-content;
+}
+
+.master-list h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.navigator-list-item {
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  border-left: 3px solid transparent; /* Placeholder for selection border */
+}
+
+.navigator-list-item:hover {
+  background-color: #f0f2f5;
+}
+
+/* Selected item style with subtle highlight and left border */
+.navigator-list-item.selected {
+  background-color: #e9efff;
+  color: #1890ff;
+  font-weight: 600;
+  border-left: 3px solid #1890ff;
+}
+
+/* --- Right Column (Detail View) --- */
+.detail-view {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.navigator-item-actions {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  display: flex;
+  gap: 12px;
+  z-index: 5;
+}
+
+.navigator-form .ant-form-item-label > label {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+
+/* --- Dark Mode --- */
+.dark-theme .master-list {
+  background-color: #262626; /* Slightly lighter than detail view for contrast */
+  color: #d9d9d9;
+}
+
+.dark-theme .master-list h2 {
+    color: #f0f0f0;
+    border-bottom-color: #424242;
+}
+
+.dark-theme .navigator-list-item {
+    color: #d9d9d9;
+}
+
+.dark-theme .navigator-list-item:hover {
+  background-color: #383838;
+}
+
+.dark-theme .navigator-list-item.selected {
+  background-color: #2c3a5e;
+  color: #91b8ff;
+  border-left-color: #40a9ff;
+}
+
+.dark-theme .detail-view {
+  background: #1f1f1f;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  color: #d9d9d9; /* Default text color for the card */
+}
+
+/* --- Form Elements in Dark Mode --- */
+.dark-theme .detail-view .ant-form-item-label > label {
+  color: #a6a6a6 !important; /* Lighter labels for readability */
+}
+
+.dark-theme .detail-view .ant-input,
+.dark-theme .detail-view .ant-input-number,
+.dark-theme .detail-view .ant-select-selector {
+  background-color: #2c2c2c !important;
+  color: #d9d9d9 !important;
+  border-color: #424242 !important;
+}
+
+.dark-theme .detail-view .ant-input-number-group-addon {
+  background-color: #383838 !important;
+  color: #a6a6a6 !important;
+  border-color: #424242 !important;
+}
+
+.dark-theme .detail-view .ant-select-arrow,
+.dark-theme .detail-view .ant-select-clear {
+  color: #a6a6a6;
+}
+
+.dark-theme .detail-view .ant-tag {
+    background-color: #383838 !important;
+    border-color: #595959 !important;
+    color: #d9d9d9 !important;
+}
+.dark-theme .detail-view .ant-tag .ant-tag-close-icon {
+    color: #bfbfbf !important;
+}
+.dark-theme .detail-view .ant-tag .ant-tag-close-icon:hover {
+    color: #fff !important;
+}
+
+/* Custom styles for Location and Search components */
+.rounded-select .ant-select-selector {
+  border-radius: 6px !important;
+  border: 1px solid #d9d9d9 !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Conditional coloring for Days Coverage */
+.bg-red-500 {
+  background-color: #ef4444 !important;
+  color: white !important;
+}
+
+.bg-orange-400 {
+  background-color: #fb923c !important;
+  color: white !important;
+}
+
+.bg-blue-600 {
+  background-color: #2563eb !important;
+}
+
+.rounded-select .ant-select-selector:hover {
+  border-color: #40a9ff !important;
+}
+
+.rounded-select.ant-select-focused .ant-select-selector {
+  border-color: #40a9ff !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2) !important;
+}
+
+.rounded-autocomplete .ant-input {
+  border-radius: 6px !important;
+  border: 1px solid #d9d9d9 !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.rounded-autocomplete .ant-input:hover {
+  border-color: #40a9ff !important;
+}
+
+.rounded-autocomplete.ant-select-focused .ant-input {
+  border-color: #40a9ff !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2) !important;
+}
+
+.rounded-input {
+  border-radius: 6px !important;
+}
+
+/* Dark mode styles for the new components */
+.dark-theme .rounded-select .ant-select-selector {
+  background-color: #2c2c2c !important;
+  color: #d9d9d9 !important;
+  border-color: #424242 !important;
+}
+
+.dark-theme .rounded-select .ant-select-selector:hover {
+  border-color: #40a9ff !important;
+}
+
+.dark-theme .rounded-autocomplete .ant-input {
+  background-color: #2c2c2c !important;
+  color: #d9d9d9 !important;
+  border-color: #424242 !important;
+}
+
+.dark-theme .rounded-autocomplete .ant-input:hover {
+  border-color: #40a9ff !important;
+}
+
+/* Dark mode styles for select components (ProductSearch, LocationSelect, CustomerSelect) */
+.dark-theme .ant-select-selector {
+  background-color: var(--card-color) !important;
+  color: #f1f1f1 !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .ant-select-selection-placeholder {
+  color: #a6a6a6 !important;
+}
+
+.dark-theme .ant-select-selection-item {
+  color: #f1f1f1 !important;
+}
+
+.dark-theme .ant-select-selection-search-input {
+  color: #f1f1f1 !important;
+}
+
+.dark-theme .ant-select-arrow {
+  color: #a6a6a6 !important;
+}
+
+.dark-theme .ant-select-clear {
+  color: #a6a6a6 !important;
+}
+
+.dark-theme .ant-select-selection-item-remove {
+  color: #a6a6a6 !important;
+}
+
+.dark-theme .ant-select-selection-item-remove:hover {
+  color: #f1f1f1 !important;
+}
+
+/* Dark mode styles for select dropdown menus */
+.dark-theme .ant-select-dropdown {
+  background-color: var(--card-color) !important;
+  border-color: #444 !important;
+}
+
+.dark-theme .ant-dropdown-menu {
+  background-color: var(--card-color) !important;
+  color: var(--text-color) !important;
+  border: 1px solid #444 !important;
+}
+
+.dark-theme .ant-dropdown-menu-item,
+.dark-theme .ant-dropdown-menu-submenu-title {
+  color: var(--text-color) !important;
+}
+
+.dark-theme .ant-dropdown-menu-item:hover,
+.dark-theme .ant-dropdown-menu-submenu-title:hover {
+  background-color: rgba(56, 132, 255, 0.18) !important;
+  color: #fff !important;
+}
+
+.dark-theme .ant-dropdown-menu-item-selected {
+  background-color: rgba(24, 144, 255, 0.3) !important;
+  color: #1890ff !important;
+}
+
+.dark-theme .ant-select-item {
+  color: #f1f1f1 !important;
+}
+
+.dark-theme .ant-select-item:hover {
+  background-color: rgba(56, 132, 255, 0.18) !important;
+}
+
+.dark-theme .ant-select-item-option-selected {
+  background-color: rgba(24, 144, 255, 0.3) !important;
+  color: #1890ff !important;
+}
+
+.dark-theme .ant-select-item-option-active {
+  background-color: rgba(56, 132, 255, 0.18) !important;
+}
+
+.dark-theme .ant-select-item-empty {
+  color: #a6a6a6 !important;
+}
+
+/* Dark mode styles for labels */
+.dark-theme label.text-gray-500,
+.dark-theme .text-gray-500 {
+  color: #a6a6a6 !important;
+}
+
+/* Dark mode styles for sidebar filter backgrounds */
+.dark-theme .bg-gray-50 {
+  background-color: var(--card-color) !important;
+}
+
+.dark-theme .border-gray-300 {
+  border-color: #434343 !important;
+}
+
+.dark-theme .border-gray-200 {
+  border-color: #434343 !important;
+} 
+
+/* Supply Planning Table Styles */
+.supply-planning-table {
+  font-family: 'Inter', sans-serif;
+}
+
+.supply-planning-table .ant-table-thead > tr > th {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #94a3b8;
+  font-weight: 600;
+  text-align: center;
+  padding: 2px;
+}
+
+/* Set table layout to fixed to respect width constraints */
+.supply-planning-table .ant-table,
+.supply-planning-table .ant-table table,
+.supply-chain-table .ant-table,
+.supply-chain-table .ant-table table {
+  table-layout: fixed !important;
+}
+
+/* Apply width constraints to all date columns (excluding first two: row_title and initial) */
+.supply-planning-table .ant-table-tbody > tr > td:not(:first-child):not(:nth-child(2)),
+.supply-planning-table .ant-table-tbody > tr > td.mps-date-column,
+.supply-chain-table .ant-table-tbody > tr > td:not(:first-child):not(:nth-child(2)),
+.supply-chain-table .ant-table-tbody > tr > td.mps-date-column {
+  padding: 8px;
+  border-bottom: 1px solid #94a3b8;
+  vertical-align: middle;
+
+  width: auto !important;
+  max-width: 50px !important;
+}
+
+.supply-planning-table .ant-table-thead > tr > th:not(:first-child):not(:nth-child(2)),
+.supply-planning-table .ant-table-thead > tr > th.mps-date-column-header,
+.supply-chain-table .ant-table-thead > tr > th:not(:first-child):not(:nth-child(2)),
+.supply-chain-table .ant-table-thead > tr > th.mps-date-column-header {
+
+  width: auto !important;
+}
+
+/* Override any inline styles from column definitions - target colgroup and col elements */
+.supply-planning-table .ant-table colgroup col:not(:first-child):not(:nth-child(2)),
+.supply-chain-table .ant-table colgroup col:not(:first-child):not(:nth-child(2)) {
+  width: auto !important;
+}
+
+.supply-planning-table .ant-table-thead > tr > th.mps-date-column-header,
+.supply-planning-table .ant-table-tbody > tr > td.mps-date-column,
+.supply-chain-table .ant-table-thead > tr > th.mps-date-column-header,
+.supply-chain-table .ant-table-tbody > tr > td.mps-date-column {
+  width: auto !important;
+}
+
+/* Row styling */
+.supply-planning-table .ant-table-tbody > tr:nth-child(3) > td:first-child {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+.supply-planning-table .ant-table-tbody > tr:nth-child(4) > td:first-child {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+.supply-planning-table .ant-table-tbody > tr:nth-child(5) > td:first-child {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+/* Planned Receipts row - Light gray background */
+.supply-planning-table .ant-table-tbody > tr.bg-gray-100 > td {
+  background-color: #f5f5f5 !important;
+}
+
+/* Confirmed receipts row - Light blue background */
+.supply-planning-table .ant-table-tbody > tr.bg-blue-100 > td {
+  background-color: #e3f2fd !important;
+}
+
+.supply-planning-table .ant-table-tbody > tr.bg-blue-200 > td {
+  background-color: #c0d9fb !important;
+}
+
+.supply-planning-table .ant-table-tbody > tr.bg-blue-300 > td {
+  background-color: #60a5fa !important;
+}
+
+/* Total Receipts row - Orange background */
+.supply-planning-table .ant-table-tbody > tr.bg-orange-200 > td {
+  background-color: #f3ac3b !important;
+}
+
+.supply-planning-table .ant-table-tbody > tr.bg-orange-100 > td {
+  background-color: #fed7aa !important;
+}
+
+/* Projected Inventory row - Blue background with white text */
+.supply-planning-table .ant-table-tbody > tr.bg-blue-600 > td {
+  background-color: #1976d2 !important;
+  font-weight: 600;
+}
+
+/* .supply-planning-table .ant-table-tbody > tr.bg-blue-600.text-white > td {
+  color: white !important;
+} */
+
+/* Projected Inventory row */
+.supply-planning-table .ant-table-tbody > tr:nth-child(9) > td:first-child {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+/* Days Coverage row */
+.supply-planning-table .ant-table-tbody > tr:nth-child(10) > td:first-child {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+/* Editable cell styling - Supply Planning Table */
+.supply-planning-table .supply-editable-row:hover {
+  background-color: #f0f8ff !important;
+}
+
+.supply-planning-table .supply-editable-row.editing {
+  background-color: #e6f7ff !important;
+}
+
+/* Days Coverage interactive styling */
+.supply-planning-table .ant-table-tbody > tr:nth-child(10) > td {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.supply-planning-table .ant-table-tbody > tr:nth-child(10) > td:hover:not(.days-coverage-colored-cell) {
+  background-color: #f0f8ff !important;
+}
+
+/* Days Coverage colored cells - cell clips, background is on inner .days-coverage-inner */
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell,
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell.ant-table-cell,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell.ant-table-cell {
+  overflow: hidden !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  vertical-align: middle !important;
+  min-width: 0 !important;
+}
+
+/* Override any inline styles or other rules that might add padding */
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell *,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell * {
+  margin: 0 !important;
+  color: white !important;
+}
+
+/* Override media query padding for colored cells */
+@media (max-width: 768px) {
+  .supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell,
+  .supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell {
+    padding: 0 !important;
+  }
+}
+
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell:hover,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell:hover {
+  opacity: 0.9;
+}
+
+/* Editable cell wrapper - no padding when it wraps days-coverage-inner (inner has its own) */
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell .editable-cell-value-wrap,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell .editable-cell-value-wrap {
+  padding: 0 !important;
+  margin: 0 !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  min-width: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+/* Ensure all text inside colored cells is white - override all possible color rules */
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell,
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell *,
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell.ant-table-cell,
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell .editable-cell-value-wrap,
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell .editable-cell-value-wrap *,
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell span,
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell div,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell *,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell.ant-table-cell,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell .editable-cell-value-wrap,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell .editable-cell-value-wrap *,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell span,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell div {
+  color: white !important;
+}
+
+/* Override the general ant-table-cell color rule for colored cells */
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell.ant-table-cell,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell.ant-table-cell {
+  color: white !important;
+}
+
+/* Remove hover border for colored cells */
+.supply-planning-table .ant-table-tbody > tr > td.days-coverage-colored-cell:hover .editable-cell-value-wrap,
+.supply-planning-table .ant-table-tbody > tr.supply-editable-row:hover > td.days-coverage-colored-cell .editable-cell-value-wrap,
+.supply-chain-table .ant-table-tbody > tr > td.days-coverage-colored-cell:hover .editable-cell-value-wrap,
+.supply-chain-table .ant-table-tbody > tr.supply-editable-row:hover > td.days-coverage-colored-cell .editable-cell-value-wrap {
+  border: none !important;
+  background-color: transparent !important;
+}
+
+/* Planning parameters styling */
+.supply-planning-table .planning-parameters {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.supply-planning-table .planning-parameters h4 {
+  margin-bottom: 12px;
+  color: #495057;
+  font-weight: 600;
+}
+
+.supply-planning-table .planning-parameters .parameter-item {
+  display: inline-block;
+  margin-right: 24px;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+/* Alert styling */
+.supply-planning-table .coverage-alert {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background-color: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 4px;
+  color: #856404;
+  font-size: 14px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .supply-planning-table .ant-table-thead > tr > th:not(:first-child):not(:nth-child(2)),
+  .supply-planning-table .ant-table-tbody > tr > td:not(:first-child):not(:nth-child(2)),
+  .supply-chain-table .ant-table-thead > tr > th:not(:first-child):not(:nth-child(2)),
+  .supply-chain-table .ant-table-tbody > tr > td:not(:first-child):not(:nth-child(2)) {
+    padding: 2px;
+    font-size: 12px;
+    width: auto !important;
+  }
+  
+  .supply-planning-table .planning-parameters .parameter-item {
+    display: block;
+    margin-bottom: 8px;
+  }
+}
+
+/* Loading state */
+.supply-planning-table .ant-spin-container {
+  min-height: 200px;
+}
+
+/* Empty state */
+.supply-planning-table .ant-empty {
+  padding: 40px 0;
+}
+
+/* Expandable row styling */
+.supply-planning-table .expandable-row {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.supply-planning-table .expandable-row:hover {
+  background-color: #f0f8ff !important;
+}
+
+.supply-planning-table .expandable-row .anticon {
+  transition: transform 0.2s;
+}
+
+/* Expanded content styling */
+.supply-planning-table .expanded-content {
+  background-color: #f8f9fa;
+  border-left: 3px solid #007bff;
+  margin-left: 20px;
+}
+
+.supply-planning-table .expanded-content .row_title {
+  font-size: 0.9em;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Breakdown row styling */
+.supply-planning-table .breakdown-row {
+  background-color: #f8f9fa;
+  border-left: 2px solid #dee2e6;
+  margin-left: 10px;
+}
+
+.supply-planning-table .breakdown-row td {
+  padding-left: 20px;
+  font-size: 0.9em;
+  color: #495057;
+}
+
+/* Purchase Orders breakdown */
+.supply-planning-table .bg-blue-50 {
+  background-color: #e3f2fd !important;
+}
+
+/* Sales Orders breakdown */
+.supply-planning-table .bg-orange-50 {
+  background-color: #fff3e0 !important;
+}
+
+/* Confirmed Receipts breakdown */
+.supply-planning-table .bg-orange-50 {
+  background-color: #fff3e0 !important;
+}
+
+/* Conditional coloring for Days Coverage cells */
+.supply-planning-table .ant-table-tbody > tr > td .bg-red-500,
+.supply-planning-table .ant-table-tbody > tr > td div.bg-red-500 {
+  background-color: #ef4444 !important;
+  color: white !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  min-width: 30px !important;
+  text-align: center !important;
+}
+
+.supply-planning-table .ant-table-tbody > tr > td .bg-orange-400,
+.supply-planning-table .ant-table-tbody > tr > td div.bg-orange-400 {
+  background-color: #fb923c !important;
+  color: white !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  min-width: 30px !important;
+  text-align: center !important;
+}
+
+.supply-planning-table .ant-table-tbody > tr > td .bg-blue-600,
+.supply-planning-table .ant-table-tbody > tr > td div.bg-blue-600 {
+  background-color: #2563eb !important;
+  color: white !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  min-width: 30px !important;
+  text-align: center !important;
+}
+
+/* Legacy Supply Chain Table Styling - Direct targeting for compatibility */
+.ant-table-tbody > tr.bg-gray-100 > td {
+  background-color: #f5f5f5 !important;
+}
+
+.ant-table-tbody > tr.bg-blue-100 > td {
+  background-color: #e3f2fd !important;
+}
+
+.ant-table-tbody > tr.bg-blue-200 > td {
+  background-color: #c0d9fb !important;
+}
+
+
+.ant-table-tbody > tr.bg-blue-300 > td {
+  background-color: #60a5fa !important;
+}
+
+.ant-table-tbody > tr.bg-orange-200 > td {
+  background-color: #f3ac3b !important;
+}
+
+.ant-table-tbody > tr.bg-orange-100 > td {
+  background-color: #fed7aa !important;
+}
+
+.ant-table-tbody > tr.bg-blue-600 > td {
+  background-color: #1976d2 !important;
+  font-weight: 600;
+}
+
+/* .ant-table-tbody > tr.bg-blue-600.text-white > td {
+  color: white !important;
+} */
+
+/* Table styling */
+.ant-table-thead > tr > th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+  text-align: center;
+  padding: 2px;
+}
+
+.ant-table-tbody > tr > td {
+  padding: 8px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+/* Editable cell styling - General (for backwards compatibility) */
+.editable-row:hover {
+  background-color: #f0f8ff !important;
+}
+
+.editable-row.editing {
+  background-color: #e6f7ff !important;
+}
+
+/* Demand module editable row styling */
+.demand-editable-row {
+  padding: 4px 8px !important;
+}
+
+.demand-editable-row:hover {
+  background-color: #f0f8ff !important;
+}
+
+.demand-editable-row.editing {
+  background-color: #e6f7ff !important;
+}
+
+.demand-editable-row .editable-cell-value-wrap {
+  padding: 0 !important;
+  min-height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  gap: 4px;
+  cursor: pointer;
+  text-align: right;
+}
+
+.demand-editable-row input[type='number'],
+.demand-editable-row input[type='text'] {
+  text-align: right;
+}
+
+.demand-table .ant-table-tbody > tr > td {
+  text-align: right !important;
+}
+
+.demand-table .ant-table-tbody > tr > td:first-child {
+  text-align: left !important;
+}
+
+/* Supply module editable row styling */
+.supply-editable-row:hover {
+  background-color: #f0f8ff !important;
+}
+
+.supply-editable-row.editing {
+  background-color: #e6f7ff !important;
+}
+
+.supply-editable-row .editable-cell-value-wrap {
+  padding: 4px 8px !important;
+  min-height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  gap: 4px;
+  text-align: right;
+  overflow: visible !important;
+  white-space: nowrap;
+}
+
+.supply-editable-row input[type='number'],
+.supply-editable-row input[type='text'] {
+  text-align: right;
+}
+
+.supply-chain-table .ant-table-tbody > tr > td {
+  text-align: right !important;
+}
+
+.supply-chain-table .ant-table-tbody > tr > td:first-child {
+  text-align: left !important;
+}
+
+/* Footer text styling */
+.text-xs.text-gray {
+  color: #6c757d;
+  font-size: 12px;
+}
+
+/* Expandable row styling */
+.expandable-row {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.expandable-row:hover {
+  background-color: #f0f8ff !important;
+}
+
+.expandable-row .anticon {
+  transition: transform 0.2s;
+}
+
+/* Expanded content styling */
+.expanded-content {
+  background-color: #f8f9fa;
+  border-left: 3px solid #007bff;
+  margin-left: 20px;
+}
+
+.expanded-content .row_title {
+  font-size: 0.9em;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Breakdown row styling */
+.breakdown-row {
+  background-color: #f8f9fa;
+  border-left: 2px solid #dee2e6;
+  margin-left: 10px;
+}
+
+.breakdown-row td {
+  padding-left: 20px;
+  font-size: 0.9em;
+  color: #495057;
+}
+
+/* Purchase Orders breakdown */
+.bg-blue-50 {
+  background-color: #e3f2fd !important;
+}
+
+/* Sales Orders breakdown */
+.bg-orange-50 {
+  background-color: #fff3e0 !important;
+}
+
+/* Confirmed Receipts breakdown */
+.bg-orange-50 {
+  background-color: #fff3e0 !important;
+}
+
+/* Conditional coloring for Days Coverage cells - ULTRA SPECIFIC */
+.ant-table-tbody > tr > td .bg-red-500,
+.ant-table-tbody > tr > td div.bg-red-500,
+div.bg-red-500,
+.bg-red-500 {
+  background-color: #ef4444 !important;
+  color: white !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  min-width: 30px !important;
+  text-align: center !important;
+  font-weight: bold !important;
+}
+
+.ant-table-tbody > tr > td .bg-orange-400,
+.ant-table-tbody > tr > td div.bg-orange-400,
+div.bg-orange-400,
+.bg-orange-400 {
+  background-color: #fb923c !important;
+  color: white !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  min-width: 30px !important;
+  text-align: center !important;
+  font-weight: bold !important;
+}
+
+.ant-table-tbody > tr > td .bg-blue-600,
+.ant-table-tbody > tr > td div.bg-blue-600,
+div.bg-blue-600 {
+  background-color: #2563eb !important;
+  color: white !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  min-width: 30px !important;
+  text-align: center !important;
+}
+
+/* Color Legend Styles */
+.color-legend {
+  background-color: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 12px;
+  margin: 12px 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.legend-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-color);
+  margin: 0 0 8px 0;
+}
+
+.legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--text-color);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1px solid #dee2e6;
+  flex-shrink: 0;
+}
+
+.legend-label {
+  font-size: 12px;
+  color: var(--text-color);
+  white-space: nowrap;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .legend-items {
+    gap: 8px;
+  }
+  
+  .legend-color {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .legend-label {
+    font-size: 11px;
+  }
+}
+
+/* IDR Grid table styling (moved from inline <style> in IdrGrid.tsx) */
+.idr-grid-table {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.idr-grid-table.ant-table-wrapper {
+  padding: 0 !important;
+}
+
+.idr-grid-table .ant-table-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.idr-grid-table .ant-table-body {
+  overflow-x: scroll !important;
+  overflow-y: auto !important;
+  max-height: 100% !important;
+}
+
+.idr-grid-table .ant-table-body table {
+  width: max-content !important;
+  min-width: 100% !important;
+}
+
+.idr-grid-table .ant-table-content {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}
+
+.idr-grid-table .ant-table-header {
+  overflow: hidden !important;
+}
+
+.idr-grid-table .ant-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.idr-grid-table .ant-table-thead > tr > th {
+  background-color: var(--table-header-bg);
+  border-top: 1px solid var(--table-border-color);
+  border-bottom: none !important;
+  padding: 8px 4px !important;
+  color: var(--table-header-text);
+}
+
+.idr-grid-table .ant-table-thead > tr > th:not(:first-child) {
+  padding: 0 !important;
+  height: auto;
+  vertical-align: bottom;
+  border-right: 1px solid var(--table-border-color) !important;
+  border-left: 1px solid var(--table-border-color) !important;
+  border-top: 2px solid var(--table-border-color) !important;
+  border-bottom: none !important;
+}
+
+.idr-grid-table .ant-table-thead > tr > th:not(:first-child):last-child {
+  border-right: none !important;
+}
+
+.idr-grid-table .ant-table-tbody > tr > td:last-child {
+  border-right: none !important;
+}
+
+.idr-grid-table .ant-table-thead > tr > th:not(:first-child)::before {
+  display: none !important;
+}
+
+.idr-grid-table .ant-table-tbody > tr > td {
+  padding: 0 !important;
+  border-right: 1px solid var(--table-border-color);
+  border-bottom: 1px solid var(--table-border-color);
+}
+
+.idr-grid-table .ant-table-tbody > tr {
+  height: 24px !important;
+}
+
+.idr-grid-table .ant-table-tbody > tr > td:first-child {
+  padding: 0 !important;
+  background-color: var(--table-fixed-column-bg);
+  width: 280px !important;
+  min-width: 280px !important;
+  max-width: 280px !important;
+}
+
+.idr-grid-table .ant-table-thead > tr > th:first-child {
+  width: 280px !important;
+  min-width: 280px !important;
+  max-width: 280px !important;
+  border-top: none !important;
+  background-color: var(--table-header-bg);
+  color: var(--table-header-text);
+}
+
+/* Ensure fixed columns work properly - Ant Design handles this automatically with scroll prop */
+.idr-grid-table .ant-table-cell-fix-left {
+  background-color: var(--table-fixed-column-bg);
+}
+
+.idr-grid-table .ant-table-thead > tr > th.ant-table-cell-fix-left {
+  background-color: var(--table-header-bg);
+  color: var(--table-header-text);
+}
+
+.idr-grid-table .ant-table-tbody > tr > td.ant-table-cell {
+  padding: 0 !important;
+}
+
+.idr-grid-table .ant-table-tbody > tr:hover > td {
+  background-color: inherit;
+}
+
+.idr-grid-table .ant-table-tbody > tr:hover > td:first-child {
+  background-color: var(--table-header-bg);
+}
+
+.idr-grid-table .ant-table-tbody > tr:hover {
+  background-color: var(--table-row-hover-bg);
+}
+
+.idr-grid-table .ant-table-tbody > tr.ant-table-measure-row {
+  display: none !important;
+}
+
+.idr-grid-table .ant-table-tbody > tr[aria-hidden='true'] {
+  display: none !important;
+}
+
+.idr-grid-table tbody.ant-table-measure-row,
+.idr-grid-table tbody[aria-hidden='true'] {
+  display: none !important;
+  height: 0 !important;
+}
+
+/* Override Ant Design default table padding for small size */
+.idr-grid-table.ant-table-small .ant-table-tbody > tr > td {
+  padding: 0 !important;
+}
+
+.idr-grid-table.ant-table-small .ant-table-thead > tr > th {
+  padding: 8px 4px !important;
+}
+
+/* Fixed columns for supply chain table */
+.supply-chain-table .ant-table-thead > tr > th.ant-table-cell-fix-left,
+.supply-chain-table .ant-table-tbody > tr > td.ant-table-cell-fix-left {
+  position: sticky !important;
+  z-index: 10 !important;
+}
+
+.supply-chain-table .ant-table-thead > tr > th.ant-table-cell-fix-left:first-child,
+.supply-chain-table .ant-table-tbody > tr > td.ant-table-cell-fix-left:first-child {
+  left: 0px !important;
+}
+
+.supply-chain-table .ant-table-thead > tr > th.ant-table-cell-fix-left:nth-child(2),
+.supply-chain-table .ant-table-tbody > tr > td.ant-table-cell-fix-left:nth-child(2) {
+  left: 150px !important;
+}
+
+/* Fixed columns for analytics table */
+/* .analytics-table .ant-table-thead > tr > th.ant-table-cell-fix-left,
+.analytics-table .ant-table-tbody > tr > td.ant-table-cell-fix-left {
+  position: sticky !important;
+  z-index: 10 !important;
+}
+
+.analytics-table .ant-table-thead > tr > th.ant-table-cell-fix-left:first-child,
+.analytics-table .ant-table-tbody > tr > td.ant-table-cell-fix-left:first-child {
+  left: 0px !important;
+} */
+
+/* Analytics table dividers and styling */
+/* .analytics-table {
+  border: 1px solid #94a3b8 !important;
+  border-radius: 6px !important;
+}
+
+.analytics-table .ant-table-thead > tr > th {
+  border-right: 1px solid #94a3b8 !important;
+  border-bottom: 1px solid #94a3b8 !important;
+  padding: 2px !important;
+  font-size: 12px !important;
+}
+
+.analytics-table .ant-table-tbody > tr > td {
+  border-right: 1px solid #94a3b8 !important;
+  border-bottom: 1px solid #94a3b8 !important;
+  padding: 2px !important;
+  font-size: 12px !important;
+  text-align: right !important;
+}
+
+.analytics-table .ant-table-tbody > tr > td:first-child {
+  text-align: left !important;
+} */
+
+/* Dark mode support - removed automatic detection to match app theme */
+
+/* Override global right alignment for analytics table */
+.analytics-table .ant-table-thead > tr > th {
+  text-align: left !important;
+  border-right: none !important;
+  border-top: none !important;
+  border-bottom: 1px solid var(--analytics-table-border) !important;
+  background-color: var(--analytics-table-bg) !important;
+  color: var(--table-header-text) !important;
+  padding: 8px 24px !important;
+  margin-top: 4px !important;
+}
+
+/* Allow vertical dividers for date columns */
+.analytics-table .ant-table-thead > tr > th.analytics-date-column-header {
+  border-left: none !important;
+  border-right: 1px solid var(--table-border-color) !important;
+  border-bottom: 1px solid var(--table-border-color) !important;
+  box-sizing: border-box !important;
+  z-index: 1 !important;
+}
+
+.analytics-table .ant-table-tbody > tr > td:not(:first-child) {
+  border-right: 1px solid var(--table-border-color) !important;
+  border-left: none !important;
+  box-sizing: border-box !important;
+}
+
+.analytics-table .ant-table-tbody > tr > td:last-child {
+  border-right: none !important;
+}
+
+/* Ensure fixed left column stays on top when scrolling */
+.analytics-table .ant-table-thead > tr > th.ant-table-cell-fix-left,
+.analytics-table .ant-table-tbody > tr > td.ant-table-cell-fix-left {
+  z-index: 200 !important;
+  background-color: var(--table-header-bg) !important;
+  box-shadow: 6px 0 8px -6px rgba(0,0,0,0.15);
+}
+
+/* Add right border to fixed DATE column to separate from date columns */
+.analytics-table .ant-table-thead > tr > th.ant-table-cell-fix-left:first-child,
+.analytics-table .ant-table-tbody > tr > td.ant-table-cell-fix-left:first-child {
+  border-right: 1px solid var(--table-border-color) !important;
+  min-width: 190px !important;
+  width: 190px !important;
+}
+
+/* Add borders to fixed left column body cells */
+.analytics-table .ant-table-tbody > tr > td.ant-table-cell-fix-left {
+  border-bottom: 1px solid var(--table-border-color) !important;
+}
+
+/* Ensure date columns stay behind fixed column */
+.analytics-table .ant-table-tbody > tr > td:not(:first-child) {
+  z-index: 1 !important;
+}
+
+.analytics-table .ant-table-thead > tr > th.analytics-date-column-header:last-child {
+  border-right: none !important;
+}
+
+/* Remove vertical dividers between header columns (::before pseudo-element) */
+.analytics-table .ant-table-thead > tr > th::before {
+  display: none !important;
+}
+
+.analytics-table .ant-table-tbody > tr > td {
+  text-align: left !important;
+}
+
+/* Scaffold Subheader */
+.scaffold-subheader {
+  background-color: var(--card-color) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+  padding: 4px 24px 8px 24px;
+  position: sticky;
+  top: 48px;
+  z-index: 999;
+}
+
+.dark-theme .scaffold-subheader {
+  background-color: var(--card-color) !important;
+  border-bottom-color: var(--border-color) !important;
+}
+
+/* Subheader */
+.subheader {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+@media only screen and (min-width: 768px) {
+  .subheader {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Subheader Actions */
+.subheader-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* --- Supply page responsive header/controls (CSS-based to avoid utility conflicts) --- */
+.supply-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding-top: 8px;
+  margin-top: -8px;
+}
+
+.supply-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media only screen and (min-width: 992px) {
+  .supply-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .supply-controls {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+
+/* Empty state layout helpers */
+.idr-container {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-color) !important;
+  background-color:var(--card-color);
+  height: 100% !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 6px !important;
+}
+
+.dark-theme .idr-container {
+  color: var(--text-color) !important;
+  background-color:var(--card-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Empty state layout helpers */
+.supply-empty-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-color) !important;
+  background-color:var(--card-color);
+  height: 88vh !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 6px !important;
+}
+
+.dark-theme .supply-empty-container {
+  color: var(--text-color) !important;
+  background-color:var(--card-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.supply-empty-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+@media only screen and (min-width: 576px) {
+  .supply-empty-actions {
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+/* Planning Parameters Drawer */
+.planning-parameters-form .ant-form-item {
+  margin-bottom: 0;
+}
+
+.planning-parameters-form .ant-form-item-label > label {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+/* Planning Parameters Tabs - using Ant Design default styling */
+
+.planning-parameters-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.planning-parameters-panel .ant-form-item:last-child {
+  margin-bottom: 0;
+}
+
+
+.alerts-panel .ant-form-item {
+  margin-bottom: 0;
+}
+
+.alerts-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.alert-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.alert-dot-critical {
+  background-color: #ef4444;
+}
+
+.alert-dot-low {
+  background-color: #fb923c;
+}
+
+.alert-dot-good {
+  background-color: #22c55e;
+}
+
+/* IDR Inventory Optimization Responsive Layout */
+.idr-optimization-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.idr-optimization-table {
+  width: 100%;
+}
+
+.idr-optimization-chart {
+  width: 100%;
+}
+
+/* Desktop layout: 60% table, 40% chart */
+@media (min-width: 1024px) {
+  .idr-optimization-content {
+    flex-direction: row;
+  }
+  
+  .idr-optimization-table {
+    width: 60%;
+  }
+  
+  .idr-optimization-chart {
+    width: 40%;
+  }
+}

@@ -1,0 +1,14 @@
+.metrics-dropdown.ant-select > .ant-select-selector {
+  background-color: #04abd3 !important;
+  border: none !important;
+  color: white;
+}
+.ant-select-selector {
+  height: 100% !important;
+  justify-content: center;
+  align-items: center;
+  border: none !important;
+}
+.ant-select.metrics-dropdown {
+  padding: 0.5rem;
+}

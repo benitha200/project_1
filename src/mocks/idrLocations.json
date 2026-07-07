@@ -1,0 +1,619 @@
+[
+    {
+        "id": 17,
+        "name": "Blue River Location",
+        "products": [
+            {
+                "id": 202,
+                "name": "Clear Beacon"
+            },
+            {
+                "id": 265,
+                "name": "Blue River 10"
+            },
+            {
+                "id": 244,
+                "name": "Swift Valley 696"
+            },
+            {
+                "id": 216,
+                "name": "Bright Valley"
+            },
+            {
+                "id": 246,
+                "name": "Green Atlas 562"
+            },
+            {
+                "id": 250,
+                "name": "Green Atlas"
+            },
+            {
+                "id": 211,
+                "name": "Solid Harbor"
+            },
+            {
+                "id": 199,
+                "name": "Apex Summit"
+            },
+            {
+                "id": 169,
+                "name": "Prime Atlas"
+            },
+            {
+                "id": 214,
+                "name": "Blue Oak"
+            },
+            {
+                "id": 153,
+                "name": "Clear Stone"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Bright Stone Location",
+        "products": [
+            {
+                "id": 150,
+                "name": "Red Valley 25"
+            },
+            {
+                "id": 167,
+                "name": "Blue Atlas 490"
+            },
+            {
+                "id": 170,
+                "name": "Prime Atlas"
+            },
+            {
+                "id": 174,
+                "name": "Red Oak"
+            },
+            {
+                "id": 185,
+                "name": "Quantum Beacon 869"
+            },
+            {
+                "id": 198,
+                "name": "Solid Beacon 762"
+            },
+            {
+                "id": 206,
+                "name": "Green Stone"
+            },
+            {
+                "id": 219,
+                "name": "Swift Horizon"
+            },
+            {
+                "id": 223,
+                "name": "Apex Beacon"
+            },
+            {
+                "id": 226,
+                "name": "Blue Harbor"
+            },
+            {
+                "id": 231,
+                "name": "Apex River 885"
+            },
+            {
+                "id": 243,
+                "name": "Swift Valley 696"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Prime River Location",
+        "products": [
+            {
+                "id": 152,
+                "name": "Quantum Horizon"
+            },
+            {
+                "id": 155,
+                "name": "Green Oak"
+            },
+            {
+                "id": 191,
+                "name": "Blue Horizon 613"
+            },
+            {
+                "id": 201,
+                "name": "Clear Beacon"
+            },
+            {
+                "id": 213,
+                "name": "Solid Cedar"
+            },
+            {
+                "id": 222,
+                "name": "Apex Beacon"
+            },
+            {
+                "id": 237,
+                "name": "Clear Horizon 642"
+            },
+            {
+                "id": 239,
+                "name": "Bright Oak"
+            },
+            {
+                "id": 245,
+                "name": "Green Atlas 562"
+            },
+            {
+                "id": 247,
+                "name": "Prime Beacon"
+            },
+            {
+                "id": 254,
+                "name": "Solid Oak"
+            },
+            {
+                "id": 262,
+                "name": "Prime Oak"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Swift Oak Location",
+        "products": [
+            {
+                "id": 151,
+                "name": "Quantum Horizon"
+            },
+            {
+                "id": 157,
+                "name": "Red Summit"
+            },
+            {
+                "id": 166,
+                "name": "Blue Atlas 490"
+            },
+            {
+                "id": 168,
+                "name": "Clear Valley"
+            },
+            {
+                "id": 176,
+                "name": "Swift Beacon"
+            },
+            {
+                "id": 181,
+                "name": "Blue Cedar"
+            },
+            {
+                "id": 183,
+                "name": "Bright Atlas"
+            },
+            {
+                "id": 188,
+                "name": "Apex Harbor"
+            },
+            {
+                "id": 194,
+                "name": "Solid Atlas"
+            },
+            {
+                "id": 203,
+                "name": "Apex Stone 80"
+            },
+            {
+                "id": 228,
+                "name": "Blue Stone"
+            },
+            {
+                "id": 258,
+                "name": "Swift Harbor"
+            },
+            {
+                "id": 260,
+                "name": "Bright Cedar 804"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "name": "Green Stone Location",
+        "products": [
+            {
+                "id": 154,
+                "name": "Clear Stone"
+            },
+            {
+                "id": 156,
+                "name": "Red Summit"
+            },
+            {
+                "id": 180,
+                "name": "Blue Cedar"
+            },
+            {
+                "id": 200,
+                "name": "Apex Summit"
+            },
+            {
+                "id": 218,
+                "name": "Red Valley"
+            },
+            {
+                "id": 221,
+                "name": "Prime Atlas 746"
+            },
+            {
+                "id": 232,
+                "name": "Swift Harbor 116"
+            },
+            {
+                "id": 235,
+                "name": "Swift Valley 873"
+            },
+            {
+                "id": 242,
+                "name": "Solid River 671"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "name": "Quantum Cedar Location 83",
+        "products": [
+            {
+                "id": 146,
+                "name": "Red Atlas"
+            },
+            {
+                "id": 148,
+                "name": "Swift Atlas 525"
+            },
+            {
+                "id": 161,
+                "name": "Red Cedar"
+            },
+            {
+                "id": 163,
+                "name": "Green Cedar"
+            },
+            {
+                "id": 165,
+                "name": "Bright Oak 256"
+            },
+            {
+                "id": 177,
+                "name": "Swift Beacon"
+            },
+            {
+                "id": 179,
+                "name": "Red Beacon"
+            },
+            {
+                "id": 187,
+                "name": "Bright Cedar"
+            },
+            {
+                "id": 189,
+                "name": "Apex Harbor"
+            },
+            {
+                "id": 196,
+                "name": "Apex Beacon 913"
+            },
+            {
+                "id": 209,
+                "name": "Clear Harbor 58"
+            },
+            {
+                "id": 217,
+                "name": "Apex Atlas"
+            },
+            {
+                "id": 227,
+                "name": "Quantum Atlas"
+            },
+            {
+                "id": 230,
+                "name": "Apex River 885"
+            },
+            {
+                "id": 234,
+                "name": "Bright River"
+            },
+            {
+                "id": 238,
+                "name": "Clear Oak"
+            },
+            {
+                "id": 248,
+                "name": "Prime Beacon"
+            },
+            {
+                "id": 249,
+                "name": "Green Atlas"
+            },
+            {
+                "id": 259,
+                "name": "Quantum Stone"
+            },
+            {
+                "id": 264,
+                "name": "Blue River 10"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "name": "Blue Atlas Location",
+        "products": [
+            {
+                "id": 158,
+                "name": "Swift Stone"
+            },
+            {
+                "id": 164,
+                "name": "Bright Oak 256"
+            },
+            {
+                "id": 172,
+                "name": "Green Valley"
+            },
+            {
+                "id": 178,
+                "name": "Quantum Harbor"
+            },
+            {
+                "id": 184,
+                "name": "Bright Atlas"
+            },
+            {
+                "id": 186,
+                "name": "Bright Cedar"
+            },
+            {
+                "id": 205,
+                "name": "Red Horizon 494"
+            },
+            {
+                "id": 208,
+                "name": "Clear Harbor 58"
+            },
+            {
+                "id": 212,
+                "name": "Solid Cedar"
+            },
+            {
+                "id": 215,
+                "name": "Bright Valley"
+            },
+            {
+                "id": 251,
+                "name": "Prime Horizon"
+            },
+            {
+                "id": 253,
+                "name": "Solid Stone"
+            },
+            {
+                "id": 255,
+                "name": "Solid Valley"
+            },
+            {
+                "id": 261,
+                "name": "Bright Cedar 804"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "name": "Swift Beacon Location",
+        "products": [
+            {
+                "id": 159,
+                "name": "Bright Beacon"
+            },
+            {
+                "id": 182,
+                "name": "Clear Atlas"
+            },
+            {
+                "id": 190,
+                "name": "Solid Oak 436"
+            },
+            {
+                "id": 192,
+                "name": "Blue Horizon 613"
+            },
+            {
+                "id": 197,
+                "name": "Solid Beacon 762"
+            },
+            {
+                "id": 149,
+                "name": "Red Valley 25"
+            },
+            {
+                "id": 207,
+                "name": "Green Stone"
+            },
+            {
+                "id": 220,
+                "name": "Swift Horizon"
+            },
+            {
+                "id": 236,
+                "name": "Clear Horizon 642"
+            },
+            {
+                "id": 240,
+                "name": "Bright Oak"
+            },
+            {
+                "id": 241,
+                "name": "Solid River 671"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "name": "Blue Stone Location 46",
+        "products": [
+            {
+                "id": 145,
+                "name": "Prime Harbor"
+            },
+            {
+                "id": 147,
+                "name": "Swift Atlas 525"
+            },
+            {
+                "id": 160,
+                "name": "Red Cedar"
+            },
+            {
+                "id": 162,
+                "name": "Green Cedar"
+            },
+            {
+                "id": 171,
+                "name": "Swift Atlas"
+            },
+            {
+                "id": 173,
+                "name": "Apex Valley"
+            },
+            {
+                "id": 175,
+                "name": "Red Oak"
+            },
+            {
+                "id": 193,
+                "name": "Green Beacon"
+            },
+            {
+                "id": 195,
+                "name": "Apex River"
+            },
+            {
+                "id": 204,
+                "name": "Quantum Beacon 666"
+            },
+            {
+                "id": 210,
+                "name": "Prime Summit 280"
+            },
+            {
+                "id": 224,
+                "name": "Swift Summit"
+            },
+            {
+                "id": 225,
+                "name": "Blue Harbor"
+            },
+            {
+                "id": 229,
+                "name": "Blue Stone"
+            },
+            {
+                "id": 233,
+                "name": "Swift Harbor 116"
+            },
+            {
+                "id": 252,
+                "name": "Prime Horizon"
+            },
+            {
+                "id": 256,
+                "name": "Bright Harbor"
+            },
+            {
+                "id": 257,
+                "name": "Quantum Oak"
+            },
+            {
+                "id": 263,
+                "name": "Prime Oak"
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "name": "Test location",
+        "products": [
+            {
+                "id": 307,
+                "name": "Product F"
+            },
+            {
+                "id": 308,
+                "name": "Product G"
+            },
+            {
+                "id": 309,
+                "name": "Product H"
+            },
+            {
+                "id": 310,
+                "name": "Product I"
+            },
+            {
+                "id": 311,
+                "name": "Product J"
+            },
+            {
+                "id": 312,
+                "name": "Product K"
+            },
+            {
+                "id": 313,
+                "name": "Product L"
+            },
+            {
+                "id": 314,
+                "name": "Product M"
+            },
+            {
+                "id": 303,
+                "name": "Product B"
+            },
+            {
+                "id": 302,
+                "name": "Product A"
+            },
+            {
+                "id": 305,
+                "name": "Product D"
+            },
+            {
+                "id": 306,
+                "name": "Product E"
+            },
+            {
+                "id": 304,
+                "name": "Product C"
+            },
+            {
+                "id": 315,
+                "name": "Product N"
+            },
+            {
+                "id": 317,
+                "name": "Product P"
+            },
+            {
+                "id": 319,
+                "name": "Product R"
+            },
+            {
+                "id": 318,
+                "name": "Product Q"
+            },
+            {
+                "id": 316,
+                "name": "Product O"
+            }
+        ]
+    }
+]
+

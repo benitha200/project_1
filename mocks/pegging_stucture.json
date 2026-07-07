@@ -1,0 +1,23 @@
+[
+    {
+        "id": 2544,
+        "location_id": null,
+        "product_id": "999",
+        "demand": {
+            "element_type": "SALES_ORDER",
+            "element_id": "60660",
+            "date": "2025-01-01",
+            "qty": "80.0",
+            "overage": "0.0"
+        },
+        "supply": {
+            "element_type": "Inventory",
+            "element_id": "394407",
+            "date": "2023-12-01",
+            "qty": "500.0",
+            "overage": "420.0"
+        },
+        "pegged_qty": "80.0",
+        "pegging_type": "Deterministic"
+    }
+]

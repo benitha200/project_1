@@ -1,0 +1,3 @@
+j#!/bin/sh
+
+echo "Rebooting Traefik on $KAMAL_HOSTS..."

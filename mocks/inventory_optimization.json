@@ -1,0 +1,243 @@
+{
+  "count": 4,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "supply_planning_item_id": "Product004_Plant03",
+      "buckets": [
+        {
+          "id": "34679",
+          "supply_planning_item_id": "Product004_Plant03",
+          "bucket_id": "2199",
+          "bucket": {
+            "id": "2199",
+            "start": "2026-02-12T00:00:00+00:00",
+            "end": "2026-02-13T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 19.81,
+            "pipeline_stock": 0.0,
+            "event_stock": 0.0,
+            "cycle_stock": 80.19,
+            "total": 100.0
+          },
+          "theoretical": {
+            "safety_stock": 19.81,
+            "pipeline_stock": 0.0,
+            "event_stock": 0.0,
+            "cycle_stock": 60.19,
+            "total": 80.0
+          }
+        },
+        {
+          "id": "34680",
+          "supply_planning_item_id": "Product004_Plant03",
+          "bucket_id": "2200",
+          "bucket": {
+            "id": "2200",
+            "start": "2026-02-13T00:00:00+00:00",
+            "end": "2026-02-14T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 22.5,
+            "pipeline_stock": 5.2,
+            "event_stock": 0.0,
+            "cycle_stock": 92.3,
+            "total": 120.0
+          },
+          "theoretical": {
+            "safety_stock": 18.0,
+            "pipeline_stock": 4.0,
+            "event_stock": 0.0,
+            "cycle_stock": 68.0,
+            "total": 90.0
+          }
+        },
+        {
+          "id": "34681",
+          "supply_planning_item_id": "Product004_Plant03",
+          "bucket_id": "2201",
+          "bucket": {
+            "id": "2201",
+            "start": "2026-02-14T00:00:00+00:00",
+            "end": "2026-02-15T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 25.0,
+            "pipeline_stock": 8.0,
+            "event_stock": 12.0,
+            "cycle_stock": 85.0,
+            "total": 130.0
+          },
+          "theoretical": {
+            "safety_stock": 20.0,
+            "pipeline_stock": 6.0,
+            "event_stock": 5.0,
+            "cycle_stock": 69.0,
+            "total": 100.0
+          }
+        }
+      ]
+    },
+    {
+      "supply_planning_item_id": "Product001_Plant01",
+      "buckets": [
+        {
+          "id": "34682",
+          "supply_planning_item_id": "Product001_Plant01",
+          "bucket_id": "2202",
+          "bucket": {
+            "id": "2202",
+            "start": "2026-02-12T00:00:00+00:00",
+            "end": "2026-02-13T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 45.2,
+            "pipeline_stock": 15.8,
+            "event_stock": 0.0,
+            "cycle_stock": 139.0,
+            "total": 200.0
+          },
+          "theoretical": {
+            "safety_stock": 38.0,
+            "pipeline_stock": 12.0,
+            "event_stock": 0.0,
+            "cycle_stock": 100.0,
+            "total": 150.0
+          }
+        },
+        {
+          "id": "34683",
+          "supply_planning_item_id": "Product001_Plant01",
+          "bucket_id": "2203",
+          "bucket": {
+            "id": "2203",
+            "start": "2026-02-13T00:00:00+00:00",
+            "end": "2026-02-14T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 42.0,
+            "pipeline_stock": 18.0,
+            "event_stock": 10.0,
+            "cycle_stock": 130.0,
+            "total": 200.0
+          },
+          "theoretical": {
+            "safety_stock": 36.0,
+            "pipeline_stock": 14.0,
+            "event_stock": 5.0,
+            "cycle_stock": 95.0,
+            "total": 150.0
+          }
+        }
+      ]
+    },
+    {
+      "supply_planning_item_id": "Product002_Plant02",
+      "buckets": [
+        {
+          "id": "34684",
+          "supply_planning_item_id": "Product002_Plant02",
+          "bucket_id": "2204",
+          "bucket": {
+            "id": "2204",
+            "start": "2026-02-12T00:00:00+00:00",
+            "end": "2026-02-13T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 8.5,
+            "pipeline_stock": 0.0,
+            "event_stock": 0.0,
+            "cycle_stock": 31.5,
+            "total": 40.0
+          },
+          "theoretical": {
+            "safety_stock": 8.5,
+            "pipeline_stock": 0.0,
+            "event_stock": 0.0,
+            "cycle_stock": 26.5,
+            "total": 35.0
+          }
+        },
+        {
+          "id": "34685",
+          "supply_planning_item_id": "Product002_Plant02",
+          "bucket_id": "2205",
+          "bucket": {
+            "id": "2205",
+            "start": "2026-02-13T00:00:00+00:00",
+            "end": "2026-02-14T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 9.0,
+            "pipeline_stock": 2.0,
+            "event_stock": 0.0,
+            "cycle_stock": 34.0,
+            "total": 45.0
+          },
+          "theoretical": {
+            "safety_stock": 8.0,
+            "pipeline_stock": 1.5,
+            "event_stock": 0.0,
+            "cycle_stock": 27.5,
+            "total": 37.0
+          }
+        },
+        {
+          "id": "34686",
+          "supply_planning_item_id": "Product002_Plant02",
+          "bucket_id": "2206",
+          "bucket": {
+            "id": "2206",
+            "start": "2026-02-14T00:00:00+00:00",
+            "end": "2026-02-15T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 10.2,
+            "pipeline_stock": 3.1,
+            "event_stock": 5.7,
+            "cycle_stock": 36.0,
+            "total": 55.0
+          },
+          "theoretical": {
+            "safety_stock": 9.0,
+            "pipeline_stock": 2.5,
+            "event_stock": 2.0,
+            "cycle_stock": 28.5,
+            "total": 42.0
+          }
+        }
+      ]
+    },
+    {
+      "supply_planning_item_id": "Product007_Plant01",
+      "buckets": [
+        {
+          "id": "34687",
+          "supply_planning_item_id": "Product007_Plant01",
+          "bucket_id": "2207",
+          "bucket": {
+            "id": "2207",
+            "start": "2026-02-12T00:00:00+00:00",
+            "end": "2026-02-13T00:00:00+00:00"
+          },
+          "actual": {
+            "safety_stock": 120.0,
+            "pipeline_stock": 45.0,
+            "event_stock": 25.0,
+            "cycle_stock": 210.0,
+            "total": 400.0
+          },
+          "theoretical": {
+            "safety_stock": 95.0,
+            "pipeline_stock": 35.0,
+            "event_stock": 15.0,
+            "cycle_stock": 155.0,
+            "total": 300.0
+          }
+        }
+      ]
+    }
+  ]
+}

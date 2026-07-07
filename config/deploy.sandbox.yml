@@ -1,0 +1,27 @@
+service: sandbox_frontend
+
+image: xeco/sandbox-frontend
+
+ssh:
+  user: devs
+
+proxy:
+  host: sandbox.barbados.xeco.be,dewulf-quality.binomium.mt
+  ssl: true
+  app_port: 3000
+  response_timeout: 60
+  buffering:
+    requests: true
+    responses: true
+  healthcheck:
+    interval: 10
+    path: /
+    timeout: 5
+
+servers:
+  web:
+    hosts:
+      - 10.133.6.52
+    proxy: true
+    options:
+      hostname: sandbox-frontend

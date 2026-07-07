@@ -1,0 +1,7 @@
+node_modules/
+/build/**
+/src/**/*.css
+/src/**/*.scss
+/src/**/*.test.js
+tailwind.js
+webpack.*.js

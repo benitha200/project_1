@@ -1,0 +1,34 @@
+service: barbados_frontend
+image: xeco/dewulf-quality-frontend
+
+registry:
+  server: registry.digitalocean.com
+  username:
+    - KAMAL_REGISTRY_USERNAME
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+
+ssh:
+  user: devs
+
+proxy:
+  # host: sandbox.barbados.xeco.be
+  host: dewulf-quality.binomium.mt
+  ssl: true
+  app_port: 3000
+  response_timeout: 60
+  buffering:
+    requests: true
+    responses: true
+  healthcheck:
+    interval: 10
+    path: /
+    timeout: 5
+
+servers:
+  web:
+    hosts:
+      - 10.133.6.52
+    proxy: true
+    options:
+      hostname: dewulf-quality-frontend

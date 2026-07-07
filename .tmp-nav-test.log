@@ -1,0 +1,356 @@
+yarn run v1.22.22
+$ jest tests/components/pages/settings/NavigatorSettings.test.tsx
+FAIL tests/components/pages/settings/NavigatorSettings.test.tsx (5.701 s)
+  AccountSettings (NavigatorSettings)
+    ✓ renders Navigator Settings title (212 ms)
+    ✓ fetches navigators on mount (18 ms)
+    ✓ displays empty state when no navigators exist (33 ms)
+    ✓ memoizes selected navigator to prevent unnecessary re-renders (126 ms)
+    ✓ handles navigator update correctly (78 ms)
+    ✓ handles empty response from API gracefully (25 ms)
+    ✓ handles array with length 0 from API (27 ms)
+    ✕ populates forecast level from navigator attributes/entity_types and branches (1456 ms)
+    ✕ renders lead-time style granularity controls in forecast form (1279 ms)
+
+  ● AccountSettings (NavigatorSettings) › populates forecast level from navigator attributes/entity_types and branches
+
+    Unable to find role="button" and name `/Add Forecast Navigator/i`
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"w-full flex flex-col items-center justify-center navigator-settings-container mt-5"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex md:flex-col sm:flex-row justify-between items-start sm:items-center w-full gap-4"[39m
+          [36m>[39m
+            [36m<h1[39m
+              [33mclass[39m=[32m"text-lg font-bold letter-28 title"[39m
+            [36m>[39m
+              [0mNavigator Settings[0m
+            [36m</h1>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-primary ant-btn-color-primary ant-btn-variant-solid md:w-full sm:w-auto"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"ant-btn-icon"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"plus"[39m
+                  [33mclass[39m=[32m"anticon anticon-plus"[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mdata-icon[39m=[32m"plus"[39m
+                    [33mfill[39m=[32m"currentColor"[39m
+                    [33mfocusable[39m=[32m"false"[39m
+                    [33mheight[39m=[32m"1em"[39m
+                    [33mviewBox[39m=[32m"64 64 896 896"[39m
+                    [33mwidth[39m=[32m"1em"[39m
+                  [36m>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</span>[39m
+              [36m</span>[39m
+              [36m<span>[39m
+                [0mAdd Navigator[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"account-settings-container w-full mt-5"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"settings-sidemenu border border-gray-200"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"ant-tabs ant-tabs-top ant-tabs-small p-2 css-dev-only-do-not-override-mncuj7"[39m
+                [33mstyle[39m=[32m"min-height: fit-content;"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-orientation[39m=[32m"horizontal"[39m
+                  [33mclass[39m=[32m"ant-tabs-nav"[39m
+                  [33mrole[39m=[32m"tablist"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-tabs-nav-wrap"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"ant-tabs-nav-list"[39m
+                      [33mstyle[39m=[32m"transform: translate(0px, 0px);"[39m
+                    [36m>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"ant-tabs-tab ant-tabs-tab-active"[39m
+                        [33mdata-node-key[39m=[32m"demand"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33maria-controls[39m=[32m"rc-tabs-test-panel-demand"[39m
+                          [33maria-selected[39m=[32m"true"[39m
+                          [33mclass[39m=[32m"ant-tabs-tab-btn"[39m
+                          [33mid[39m=[32m"rc-tabs-test-tab-demand"[39m
+                          [33mrole[39m=[32m"tab"[39m
+                          [33mtabindex[39m=[32m"0"[39m
+                        [36m>[39m
+                          [36m<span[39m
+                            [33mclass[39m=[32m"ant-tabs-tab-icon"[39m
+                          [36m>[39m
+                            [36m<svg[39m
+                              [33mfill[39m=[32m"currentColor"[39m
+                              [33mheight[39m=[32m"1em"[39m
+                              [33mstroke[39m=[32m"currentColor"[39m
+                              [33mstroke-width[39m=[32m"0"[39m
+                              [33mviewBox[39m=[32m"0 0 384 512"[39m
+                              [33mwidth[39m=[32m"1em"[39m
+                              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                            [36m>[39m
+                              [36m<path[39m
+                                [33md[39m=[32m"M64 48c-8.8 0-16 7.2-16 16l0 384c0 8.8 7.2 16 16 16l80 0 0-64c0-26.5 21.5-48 48-48s48 21.5 48 48l0 64 80 0c8.8 0 16-7.2 16-16l0-384c0-8.8-7.2-16-16-16L64 48zM0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 384c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 64zm88 40c0-8.8 7.2-16 16-16l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48zM232 88l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48c0-8.8 7.2-16 16-16zM88 232c0-8.8 7.2-16 16-16l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48zm144-16l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48c0-8.8 7.2-16 16-16z"[39m
+                              [36m/>[39m
+                            [36m</svg>[39m
+                          [36m</span>[39m
+                          [36m<span>[39m
+                            [0mDemand[0m
+                          [36m</span>[39m
+                        [36m</div>[39m
+                      [36m</div>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"ant-tabs-tab"[39m
+                        [33mdata-node-key[39m=[32m"supply"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33maria-controls[39m=[32m"rc-tabs-test-panel-supply"[39m
+                          [33maria-selected[39m=[32m"false"[39m
+                          [33mclass[39m=[32m"ant-tabs-tab-btn"[39m
+                          [33mid[39m=[32m"rc-tabs-test-tab-supply"[39m
+                          [33mrole[39m=[32m"tab"[39m
+                          [33mtabindex[39m=[32m"-1"[39m
+                        [36m>[39m
+                          [36m<span[39m
+                            [33mclass[39m=[32m"ant-tabs-tab-icon"[39m
+                          [36m>[39m
+                            [36m<svg[39m
+                              [33mfill[39m=[32m"currentColor"[39m
+                              [33mheight[39m=[32m"1em"[39m
+                              [33mstroke[39m=[32m"currentColor"[39m
+                              [33mstroke-width[39m=[32m"0"[39m
+                              [33mviewBox[39m=[32m"0 0 512 512"[39m
+                              [33mwidth[39m=[32m"1em"[39m
+                              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                            [36m>[39m
+                              [36m<path[39m
+                                [33md[39m=[32m"M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64L0 400c0 44.2 35.8 80 80 80l...
+
+      226 |     );
+      227 |
+    > 228 |     const addForecastButtons = await screen.findAllByRole('button', { name: /Add Forecast Navigator/i });
+          |                                             ^
+      229 |     _fireEvent.click(addForecastButtons[0]);
+      230 |
+      231 |     const placeholder = await screen.findByText('Select Product/Location/Customer attribute');
+
+      at waitForWrapper (node_modules/@testing-library/dom/dist/wait-for.js:163:27)
+      at findAllByRole (node_modules/@testing-library/dom/dist/query-helpers.js:86:33)
+      at Object.<anonymous> (tests/components/pages/settings/NavigatorSettings.test.tsx:228:45)
+
+  ● AccountSettings (NavigatorSettings) › renders lead-time style granularity controls in forecast form
+
+    Unable to find role="button" and name `/Add Forecast Navigator/i`
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"w-full flex flex-col items-center justify-center navigator-settings-container mt-5"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex md:flex-col sm:flex-row justify-between items-start sm:items-center w-full gap-4"[39m
+          [36m>[39m
+            [36m<h1[39m
+              [33mclass[39m=[32m"text-lg font-bold letter-28 title"[39m
+            [36m>[39m
+              [0mNavigator Settings[0m
+            [36m</h1>[39m
+            [36m<button[39m
+              [33mclass[39m=[32m"ant-btn css-dev-only-do-not-override-mncuj7 ant-btn-primary ant-btn-color-primary ant-btn-variant-solid md:w-full sm:w-auto"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"ant-btn-icon"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"plus"[39m
+                  [33mclass[39m=[32m"anticon anticon-plus"[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mdata-icon[39m=[32m"plus"[39m
+                    [33mfill[39m=[32m"currentColor"[39m
+                    [33mfocusable[39m=[32m"false"[39m
+                    [33mheight[39m=[32m"1em"[39m
+                    [33mviewBox[39m=[32m"64 64 896 896"[39m
+                    [33mwidth[39m=[32m"1em"[39m
+                  [36m>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"[39m
+                    [36m/>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</span>[39m
+              [36m</span>[39m
+              [36m<span>[39m
+                [0mAdd Navigator[0m
+              [36m</span>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"account-settings-container w-full mt-5"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"settings-sidemenu border border-gray-200"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"ant-tabs ant-tabs-top ant-tabs-small p-2 css-dev-only-do-not-override-mncuj7"[39m
+                [33mstyle[39m=[32m"min-height: fit-content;"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-orientation[39m=[32m"horizontal"[39m
+                  [33mclass[39m=[32m"ant-tabs-nav"[39m
+                  [33mrole[39m=[32m"tablist"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-tabs-nav-wrap"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"ant-tabs-nav-list"[39m
+                      [33mstyle[39m=[32m"transform: translate(0px, 0px);"[39m
+                    [36m>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"ant-tabs-tab ant-tabs-tab-active"[39m
+                        [33mdata-node-key[39m=[32m"demand"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33maria-controls[39m=[32m"rc-tabs-test-panel-demand"[39m
+                          [33maria-selected[39m=[32m"true"[39m
+                          [33mclass[39m=[32m"ant-tabs-tab-btn"[39m
+                          [33mid[39m=[32m"rc-tabs-test-tab-demand"[39m
+                          [33mrole[39m=[32m"tab"[39m
+                          [33mtabindex[39m=[32m"0"[39m
+                        [36m>[39m
+                          [36m<span[39m
+                            [33mclass[39m=[32m"ant-tabs-tab-icon"[39m
+                          [36m>[39m
+                            [36m<svg[39m
+                              [33mfill[39m=[32m"currentColor"[39m
+                              [33mheight[39m=[32m"1em"[39m
+                              [33mstroke[39m=[32m"currentColor"[39m
+                              [33mstroke-width[39m=[32m"0"[39m
+                              [33mviewBox[39m=[32m"0 0 384 512"[39m
+                              [33mwidth[39m=[32m"1em"[39m
+                              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                            [36m>[39m
+                              [36m<path[39m
+                                [33md[39m=[32m"M64 48c-8.8 0-16 7.2-16 16l0 384c0 8.8 7.2 16 16 16l80 0 0-64c0-26.5 21.5-48 48-48s48 21.5 48 48l0 64 80 0c8.8 0 16-7.2 16-16l0-384c0-8.8-7.2-16-16-16L64 48zM0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 384c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 64zm88 40c0-8.8 7.2-16 16-16l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48zM232 88l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48c0-8.8 7.2-16 16-16zM88 232c0-8.8 7.2-16 16-16l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48zm144-16l48 0c8.8 0 16 7.2 16 16l0 48c0 8.8-7.2 16-16 16l-48 0c-8.8 0-16-7.2-16-16l0-48c0-8.8 7.2-16 16-16z"[39m
+                              [36m/>[39m
+                            [36m</svg>[39m
+                          [36m</span>[39m
+                          [36m<span>[39m
+                            [0mDemand[0m
+                          [36m</span>[39m
+                        [36m</div>[39m
+                      [36m</div>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"ant-tabs-tab"[39m
+                        [33mdata-node-key[39m=[32m"supply"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33maria-controls[39m=[32m"rc-tabs-test-panel-supply"[39m
+                          [33maria-selected[39m=[32m"false"[39m
+                          [33mclass[39m=[32m"ant-tabs-tab-btn"[39m
+                          [33mid[39m=[32m"rc-tabs-test-tab-supply"[39m
+                          [33mrole[39m=[32m"tab"[39m
+                          [33mtabindex[39m=[32m"-1"[39m
+                        [36m>[39m
+                          [36m<span[39m
+                            [33mclass[39m=[32m"ant-tabs-tab-icon"[39m
+                          [36m>[39m
+                            [36m<svg[39m
+                              [33mfill[39m=[32m"currentColor"[39m
+                              [33mheight[39m=[32m"1em"[39m
+                              [33mstroke[39m=[32m"currentColor"[39m
+                              [33mstroke-width[39m=[32m"0"[39m
+                              [33mviewBox[39m=[32m"0 0 512 512"[39m
+                              [33mwidth[39m=[32m"1em"[39m
+                              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                            [36m>[39m
+                              [36m<path[39m
+                                [33md[39m=[32m"M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64L0 400c0 44.2 35.8 80 80 80l...
+
+      250 |     );
+      251 |
+    > 252 |     const addForecastButtons = await screen.findAllByRole('button', { name: /Add Forecast Navigator/i });
+          |                                             ^
+      253 |     _fireEvent.click(addForecastButtons[0]);
+      254 |
+      255 |     await waitFor(() => {
+
+      at waitForWrapper (node_modules/@testing-library/dom/dist/wait-for.js:163:27)
+      at findAllByRole (node_modules/@testing-library/dom/dist/query-helpers.js:86:33)
+      at Object.<anonymous> (tests/components/pages/settings/NavigatorSettings.test.tsx:252:45)
+
+---------------------------------|---------|----------|---------|---------|-------------------
+File                             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+---------------------------------|---------|----------|---------|---------|-------------------
+All files                        |    0.51 |      0.1 |       0 |    0.53 |                   
+ Hooks                           |       0 |        0 |       0 |       0 |                   
+  useAnalytics.ts                |       0 |        0 |       0 |       0 | 41-464            
+  useAuthSync.ts                 |       0 |        0 |       0 |       0 | 6-53              
+  useDemand.ts                   |       0 |        0 |       0 |       0 | 54-692            
+  useDemandFilters.ts            |       0 |        0 |       0 |       0 | 23-92             
+  useFva.ts                      |       0 |        0 |       0 |       0 | 27-231            
+  useIdr.ts                      |       0 |        0 |       0 |       0 | 17-224            
+  useInventoryOptimization.ts    |       0 |        0 |       0 |       0 | 14-139            
+  useLogout.ts                   |       0 |        0 |       0 |       0 | 49-203            
+  useMediaQuery.ts               |       0 |        0 |       0 |       0 | 3-30              
+  useNavAttributes.ts            |       0 |        0 |       0 |       0 | 24-171            
+  useSop.ts                      |       0 |        0 |       0 |       0 | 31-529            
+  useSupply.ts                   |       0 |        0 |       0 |       0 | 44-1445           
+  useTreeData.ts                 |       0 |        0 |       0 |       0 | 16-202            
+ utils                           |       0 |        0 |       0 |       0 |                   
+  WeekDataConverter.tsx          |       0 |        0 |       0 |       0 | 21-243            
+ utils/configs                   |      20 |    66.66 |       0 |   22.22 |                   
+  index.ts                       |       0 |        0 |       0 |       0 | 5-15              
+  keys.ts                        |   66.66 |      100 |     100 |     100 |                   
+ utils/helpers                   |    1.06 |        0 |       0 |    1.05 |                   
+  Storage.ts                     |       0 |        0 |       0 |       0 | 7-274             
+  colors.ts                      |       0 |        0 |       0 |       0 | 1-49              
+  constants.ts                   |   53.12 |      100 |     100 |   88.88 | 11,20             
+  debounce.ts                    |       0 |        0 |       0 |       0 | 13-48             
+  elementizers.tsx               |       0 |        0 |       0 |       0 | 8-357             
+  espaceRemover.ts               |       0 |        0 |       0 |       0 | 1-14              
+  excelFileParser.ts             |       0 |        0 |       0 |       0 | 10-365            
+  exportFiles.ts                 |       0 |        0 |       0 |       0 | 4-46              
+  granularityData.ts             |       0 |        0 |       0 |       0 | 8-191             
+  index.ts                       |       0 |        0 |       0 |       0 | 33-1582           
+  isExpired.ts                   |       0 |        0 |       0 |       0 | 10-54             
+  logger.ts                      |       0 |        0 |       0 |       0 | 2-15              
+  streamingFileParser.ts         |       0 |        0 |       0 |       0 | 8-556             
+  supplyPlanningDataGenerator.ts |       0 |      100 |       0 |       0 | 3-93              
+---------------------------------|---------|----------|---------|---------|-------------------
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 7 passed, 9 total
+Snapshots:   0 total
+Time:        7.146 s
+Ran all test suites matching /tests\/components\/pages\/settings\/NavigatorSettings.test.tsx/i.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

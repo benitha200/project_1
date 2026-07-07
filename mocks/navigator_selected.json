@@ -1,0 +1,23 @@
+{
+  "id": 11,
+  "name": "Second supply nav",
+  "description": null,
+  "attributes": [
+      "country",
+      "region",
+      "name",
+      "brand",
+      "color",
+      "size"
+  ],
+  "entity_types": [
+      "Location",
+      "Location",
+      "Location",
+      "Product",
+      "Product",
+      "Product"
+  ],
+  "is_selected": false,
+  "nav_type": "supply"
+}

@@ -1,0 +1,26 @@
+service: quality_frontend
+
+image: xeco/quality-frontend
+
+ssh:
+  user: devs
+
+proxy:
+  host: quality.barbados.xeco.be
+  app_port: 3000
+  response_timeout: 60
+  buffering:
+    requests: true
+    responses: true
+  healthcheck:
+    interval: 10
+    path: /
+    timeout: 5
+
+servers:
+  web:
+    hosts:
+      - 10.133.6.60
+    proxy: true
+    options:
+      hostname: quality-frontend

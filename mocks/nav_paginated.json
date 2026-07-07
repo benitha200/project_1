@@ -1,0 +1,59 @@
+{
+  "location": [
+    {
+      "name": "Warehouse A",
+      "entity_type": "location",
+      "empty_history": false,
+      "product": {
+        "items": [
+          {
+            "name": "Product X",
+            "entity_type": "product",
+            "empty_history": false,
+            "_ITEM_ID_": {
+              "items": [
+                { "_VALUE_": "L_WH+A+P_1001", "empty_history": false },
+                { "_VALUE_": "L_WH+A+P_1002", "empty_history": false }
+              ],
+              "pagination": { "page": 1, "page_size": 2, "total": 8, "next_page": 2 }
+            }
+          },
+          {
+            "name": "Product Y",
+            "entity_type": "product",
+            "empty_history": false,
+            "_ITEM_ID_": {
+              "items": [
+                { "_VALUE_": "L_WH+A+P_2001", "empty_history": false },
+                { "_VALUE_": "L_WH+A+P_2002", "empty_history": false }
+              ],
+              "pagination": { "page": 1, "page_size": 2, "total": 4, "next_page": null }
+            }
+          }
+        ],
+        "pagination": { "page": 1, "page_size": 2, "total": 10, "next_page": 2 }
+      }
+    },
+    {
+      "name": "Warehouse B",
+      "entity_type": "location",
+      "empty_history": false,
+      "product": {
+        "items": [
+          {
+            "name": "Product Z",
+            "entity_type": "product",
+            "empty_history": false,
+            "_ITEM_ID_": {
+              "items": [
+                { "_VALUE_": "L_WH+B+P_3001", "empty_history": false }
+              ],
+              "pagination": { "page": 1, "page_size": 1, "total": 1, "next_page": null }
+            }
+          }
+        ],
+        "pagination": { "page": 1, "page_size": 1, "total": 1, "next_page": null }
+      }
+    }
+  ]
+}

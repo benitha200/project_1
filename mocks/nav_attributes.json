@@ -1,0 +1,6 @@
+{
+  "Product": ["line", "family", "region", "category", "item", "name"],
+  "Location": ["name", "family", "region"],
+  "Customer": ["name", "country"]
+}
+

@@ -1,0 +1,26 @@
+service: production_live_frontend
+
+image: xeco/production-live-frontend
+
+ssh:
+  user: devs
+
+proxy:
+  host: production-live.barbados.xeco.be
+  app_port: 3000
+  response_timeout: 60
+  buffering:
+    requests: true
+    responses: true
+  healthcheck:
+    interval: 10
+    path: /
+    timeout: 5
+
+servers:
+  web:
+    hosts:
+      - 10.133.6.60
+    proxy: true
+    options:
+      hostname: production-live-frontend

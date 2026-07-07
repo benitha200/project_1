@@ -1,0 +1,1466 @@
+{
+    "message": "success",
+    "data": {
+        "id": [
+            {
+                "_VALUE_": "PROD001",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Diagnostic Cartridge Alpha",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD001_LOC-DC02_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD001_LOC-PL03_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD001_LOC-PL03_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD001_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD001_LOC-PL03_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD001_LOC-WH04_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD001_LOC-WH04_CUST-005",
+                                "empty_history": true
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD002",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Reagent Kit R-Prime",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD002_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD002_LOC-DC02_CUST-002",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD003",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "PCR Test Module X1",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD003_LOC-PL03_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD003_LOC-WH01_CUST-004",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD004",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Molecular Assay Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD004_LOC-PL03_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD004_LOC-PL03_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD004_LOC-PL03_CUST-010",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD005",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Biomarker Detection Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD005_LOC-DC02_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD005_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD006",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Rapid Test Cassette",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD006_LOC-DC02_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD006_LOC-DC02_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD006_LOC-PL03_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD006_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD006_LOC-PL03_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD006_LOC-WH01_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD006_LOC-WH01_CUST-003",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD007",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Sample Collection Tube",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD007_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD007_LOC-DC02_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD007_LOC-DC02_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD007_LOC-DC02_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD007_LOC-PL03_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD007_LOC-PL03_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD007_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD007_LOC-WH04_CUST-004",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD008",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Extraction Buffer Solution",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD008_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD008_LOC-DC02_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD008_LOC-DC02_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD008_LOC-WH01_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD008_LOC-WH01_CUST-007",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD009",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Control Sample Set",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD009_LOC-WH01_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD009_LOC-WH01_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD009_LOC-WH01_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD009_LOC-WH01_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD009_LOC-WH01_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD009_LOC-WH04_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD009_LOC-WH04_CUST-003",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD010",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Calibration Reference Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD010_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD010_LOC-DC02_CUST-008",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD011",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Immunoassay Reagent Pack",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD011_LOC-PL03_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD011_LOC-PL03_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD011_LOC-PL03_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD011_LOC-PL03_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD011_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD012",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Nucleic Acid Amplification Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD012_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD012_LOC-DC02_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD012_LOC-DC02_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD012_LOC-DC02_CUST-006",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD013",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Viral Detection Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD013_LOC-WH04_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD013_LOC-WH04_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD013_LOC-WH04_CUST-007",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD014",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Bacterial ID Module",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD014_LOC-DC02_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-DC02_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-DC02_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-PL03_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-PL03_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-WH01_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-WH01_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-WH04_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD014_LOC-WH04_CUST-002",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD015",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Respiratory Panel Plus",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD015_LOC-PL03_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD015_LOC-PL03_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD015_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD015_LOC-PL03_CUST-008",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD016",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Gastrointestinal Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD016_LOC-WH01_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD017",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Blood Culture System",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD017_LOC-PL03_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD017_LOC-PL03_CUST-003",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD017_LOC-PL03_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD017_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD017_LOC-PL03_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD017_LOC-WH01_CUST-004",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD019",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Sepsis Detection Module",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD019_LOC-PL03_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD019_LOC-PL03_CUST-005",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD020",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Oncology Marker Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD020_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD020_LOC-DC02_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD020_LOC-DC02_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD020_LOC-WH04_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD020_LOC-WH04_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD020_LOC-WH04_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD020_LOC-WH04_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD021",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Cardiac Biomarker Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD021_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD021_LOC-WH04_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD021_LOC-WH04_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD021_LOC-WH04_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD022",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Thyroid Function Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD022_LOC-PL03_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD022_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD022_LOC-PL03_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD022_LOC-WH01_CUST-004",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD022_LOC-WH01_CUST-007",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD023",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Diabetes Monitoring Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD023_LOC-DC02_CUST-010",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD023_LOC-WH01_CUST-005",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD024",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Liver Function Assay",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD024_LOC-PL03_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD024_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD024_LOC-WH04_CUST-007",
+                                "empty_history": true
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD025",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Renal Function Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD025_LOC-WH01_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD025_LOC-WH01_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD025_LOC-WH01_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD025_LOC-WH04_CUST-006",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD026",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Coagulation Test Module",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD026_LOC-DC02_CUST-003",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD026_LOC-DC02_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD026_LOC-DC02_CUST-010",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD026_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD026_LOC-WH01_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD026_LOC-WH01_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD027",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Hematology Control Set",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD027_LOC-PL03_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD027_LOC-PL03_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD027_LOC-PL03_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD027_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD027_LOC-WH04_CUST-010",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD028",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Quality Control Materials",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD028_LOC-DC02_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD028_LOC-DC02_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD028_LOC-PL03_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD028_LOC-PL03_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD028_LOC-WH01_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD028_LOC-WH01_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD028_LOC-WH01_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD028_LOC-WH04_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD029",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Calibrator Solution Pack",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD029_LOC-PL03_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD029_LOC-PL03_CUST-005",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD029_LOC-PL03_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD029_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD029_LOC-WH01_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD029_LOC-WH01_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD030",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Wash Buffer Concentrate",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD030_LOC-PL03_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD030_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD030_LOC-PL03_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD030_LOC-WH01_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD030_LOC-WH01_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD030_LOC-WH01_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD030_LOC-WH01_CUST-006",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD031",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Diluent Solution",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD031_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD031_LOC-DC02_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD031_LOC-WH04_CUST-001",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD032",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Enzyme Conjugate Reagent",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD032_LOC-DC02_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD032_LOC-DC02_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD032_LOC-DC02_CUST-008",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD033",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Substrate Solution Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD033_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD033_LOC-DC02_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD033_LOC-DC02_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD033_LOC-DC02_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD034",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Stop Solution Reagent",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD034_LOC-DC02_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD034_LOC-DC02_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD034_LOC-WH01_CUST-004",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD035",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Positive Control Sample",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD035_LOC-DC02_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-DC02_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-DC02_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-DC02_CUST-007",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-DC02_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-WH01_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-WH01_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-WH01_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-WH01_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD035_LOC-WH01_CUST-010",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD036",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Negative Control Sample",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD036_LOC-WH04_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD037",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Internal Control Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD037_LOC-PL03_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD037_LOC-PL03_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD037_LOC-PL03_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD037_LOC-PL03_CUST-008",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD039",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Proficiency Test Kit",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD039_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD039_LOC-DC02_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD039_LOC-DC02_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD039_LOC-DC02_CUST-009",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD039_LOC-DC02_CUST-010",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD039_LOC-WH04_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD039_LOC-WH04_CUST-006",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD040",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Training Sample Pack",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD040_LOC-PL03_CUST-002",
+                                "empty_history": true
+                            },
+                            {
+                                "_VALUE_": "PROD040_LOC-PL03_CUST-003",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD040_LOC-PL03_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD040_LOC-PL03_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD040_LOC-WH01_CUST-007",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD041",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Emergency Test Module",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD041_LOC-WH01_CUST-005",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD042",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Point-of-Care Cassette",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD042_LOC-WH01_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD042_LOC-WH01_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD043",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Lab Automation Cartridge",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD043_LOC-DC02_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD043_LOC-DC02_CUST-006",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD044",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "High-Throughput Module",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD044_LOC-WH04_CUST-005",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD044_LOC-WH04_CUST-007",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD045",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Specialty Reagent Pack",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD045_LOC-DC02_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD045_LOC-DC02_CUST-008",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD047",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Companion Diagnostic Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD047_LOC-DC02_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD047_LOC-DC02_CUST-004",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD047_LOC-DC02_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD047_LOC-DC02_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD048",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Pharmacogenomics Module",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD048_LOC-PL03_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD048_LOC-WH01_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD048_LOC-WH01_CUST-008",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD048_LOC-WH01_CUST-010",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD049",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Infectious Disease Panel",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD049_LOC-DC02_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD049_LOC-DC02_CUST-006",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD049_LOC-DC02_CUST-007",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD049_LOC-WH01_CUST-001",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD049_LOC-WH01_CUST-009",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            },
+            {
+                "_VALUE_": "PROD050",
+                "entity_type": "product",
+                "description": [
+                    {
+                        "_VALUE_": "Multiplex Detection System",
+                        "entity_type": null,
+                        "_ITEM_ID_": [
+                            {
+                                "_VALUE_": "PROD050_LOC-WH04_CUST-002",
+                                "empty_history": false
+                            },
+                            {
+                                "_VALUE_": "PROD050_LOC-WH04_CUST-005",
+                                "empty_history": false
+                            }
+                        ],
+                        "empty_history": false
+                    }
+                ],
+                "empty_history": false
+            }
+        ],
+        "entity_type": "product"
+    }
+}
